@@ -1,0 +1,160 @@
+# The Prompt Protocol: Volume I — Album Critique Summary
+
+**Date:** December 2026
+**Scope:** Six-track educational study album for WGU D685 (Practical Applications of Prompt). Critique run with `core/methodology/critique.md` (Layers 1, 2, 2.5, 3 plus calibration), report format `references/CRITIQUE_REPORT_TEMPLATE.md`, Suno V6 conventions from `references/V6_TAG_DISCOVERY.md` and `references/V6_TAG_REFERENCE.md`. Each report adds an Educational Accuracy lens and an Exam Readiness section.
+**Context rule:** every track is scored as a study and memorization tool in its album slot, not as a radio single.
+**Source limitation:** the WGU lesson files (L-1.1.txt etc.) are unavailable. Accuracy is checked against general, well-established AI/ML knowledge; exam alignment uses public secondary study material (the Phoenix & Taylor course text for the five principles, public study notes for the limitation categories and prompt anatomy). It is secondary-source alignment, not official. No exam-dump sites were used.
+**Not run:** `tools/validate-song.py` (enforces v5.5 rules and false-fails V6 material).
+
+Per-track reports:
+[01](01_The_Artificial_Mind_critique.md) ·
+[02](02_Data_Is_the_Fuel_critique.md) ·
+[03](03_The_Machine_Can_Be_Wrong_critique.md) ·
+[04](04_Control_the_Output_critique.md) ·
+[05](05_The_Five_Principles_critique.md) ·
+[06](06_PIIOA_critique.md)
+
+---
+
+## Scoreboard
+
+| # | Track | Core composite | Advanced composite | Suno verdict (author's original style) | Gate result | Exam alignment: scenario recognition | Top exam gap |
+|---|---|---|---|---|---|---|---|
+| 1 | The Artificial Mind | 6.2 | 5.8 | MISMATCHED (4 SUBOPTIMAL) | Below 7.0: return to concept (Stage 1) | 4/10 | Wrong summarization definition; robotics and detection vs classification not in a chorus; no "weak AI" synonym |
+| 2 | Data Is the Fuel | 5.8 | 5.4 | COULD IMPROVE (3 SUBOPTIMAL) | Below 7.0: return to concept (Stage 1) | 4/10 | Structured vs unstructured named, never defined, in a chorus; no fine-tuning scenario |
+| 3 | The Machine Can Be Wrong | 6.7 | 6.4 | COULD IMPROVE (3 SUBOPTIMAL) | Below 7.0: return to concept (Stage 1) | 5/10 | Three limitation categories named but no item sorted into them |
+| 4 | Control the Output | 7.0 | 6.6 | COULD IMPROVE (2 SUBOPTIMAL) | 7.0-8.4: revise (Stage 3) | 6/10 | "Tell the model what you want to hear"; ambiguous false-positive example |
+| 5 | The Five Principles | 6.3 | 6.0 | COULD IMPROVE (2 SUBOPTIMAL) | Below 7.0: return to concept (Stage 1) | 4/10 | Give Direction and Divide Labor glosses only partly match the source definitions |
+| 6 | P-I-I-O-A | 7.1 | 6.4 | MISMATCHED (4 SUBOPTIMAL) | 7.0-8.4: revise (Stage 3) | 8/10 | "Context" assigned to Additional Information, never to Input Content |
+| | **Album mean** | **6.5** | **6.1** | | No track clears 8.5 | **5.2/10** | |
+
+No Album-Context check returned FAIL, so no override applies. The Suno verdicts describe the author's original style prompts; recommended replacements are now applied in the song files (see Style Changes). "MISMATCHED" for Tracks 1 and 6 comes from the four-SUBOPTIMAL counting rule (omissions and the Track 1 / Track 6 palette duplication), not from a style that fights the lyrics.
+
+**Reading the gate:** four tracks fall below 7.0, which under the methodology means "return to concept". For this album that means a structural rebuild of the verses around the memorization targets and scenarios, not a new topic. Each report's Decision Gate gives the brief. Track 6's structure (define, relate, apply in a scenario, quiz, recap) is the template.
+
+---
+
+## Character-Limit Status
+
+Counted with a Python script over the lyrics as given in each song file (everything after `## LYRICS:`, stripped, section tags included). Style counts are the full style prompt strings.
+
+| # | Lyrics chars (limit 5000) | Lyrics chars without blank lines | Sung lines | Est. length (lines x 2.5s + intro) | Original style chars | Applied style chars (limit 1000) | Status |
+|---|---|---|---|---|---|---|---|
+| 1 | 2,647 | 2,629 | 80 | ~3:40 | 296 | 361 | PASS |
+| 2 | 2,896 | 2,874 | 90 | ~4:05 | 275 | 317 | PASS |
+| 3 | 3,181 | 3,159 | 95 | ~4:20 | 295 | 323 | PASS |
+| 4 | 2,599 | 2,580 | 80 | ~3:40 | 281 | 291 | PASS |
+| 5 | 3,233 | 3,208 | 100 | ~4:30 | 283 | 332 | PASS |
+| 6 | 3,460 | 3,434 | 108 | ~4:50 | 323 | 330 | PASS |
+
+All six are under 5000 even after adding the missing `[Title:]`, `[Production Direction:]`, `[Vocal Direction:]`, `[End]` and canonical V6 section tags (about +350 to +600 chars each; Track 6 would reach about 4,000). Tracks 2, 3 and 5 looked long but are not near the limit; their problem is runtime and dead zones, not characters. All six original style prompts carry 12 comma-separated descriptors (over the v5.5 5-8 sweet spot, which is not yet re-validated for V6), and none named a key.
+
+---
+
+## Style Changes (applied to `songs/prompt_protocol_vol1/`)
+
+Priorities for "better", in order: (a) intelligibility of dense technical terms, (b) chorus mnemonic memorability, (c) a distinct sonic identity per lesson, (d) a key that fits the lesson's tone, (e) Suno V6 conventions (style = the WHAT, genre first, no artist or gear names, ≤1000 chars). No original scored OPTIMAL, so each track takes the better alternative from its report (Option B in all six). The author's original is kept below the new style in each song file; lyrics are unchanged.
+
+| # | Original style (author) | New style (applied) | Reason (priority) |
+|---|---|---|---|
+| 1 | Modern electronic rock, 112 BPM, clear male baritone, driving electronic bass, rhythmic guitars, punchy drums | Synth-pop rock, A minor verses to C major chorus, 112 BPM, warm baritone mixed forward, close-mic verses, gang vocals on key terms, arpeggiated synths, clean guitars, 1980s-inspired textures | (a) clean mix and forward close-mic lead; (b) gang vocals on the learning-type terms; (c) breaks the duplication with Track 6; (d) minor-to-major marks verse detail vs chorus concept |
+| 2 | Industrial synth-rock, 120 BPM, rhythmic baritone, mechanical percussion, pulsing synths, distorted bass | Electro-industrial dance-rock, D minor, 118 BPM, four-on-the-floor, half-spoken verses mixed upfront, call-and-response gang chants, sequencer synths, bass below the vocal, minimal reverb | (a) vocal above the bass, no distortion wall; (b) two-part call-and-response hook; (c) dance grid separates it from Track 3; (d) cold D minor |
+| 3 | Dark industrial alternative rock, 96 BPM, deep gritty baritone, ominous synths, heavy distorted bass | Cinematic dark rock, C minor, 92 BPM half-time, clear-diction baritone upfront, whispered spoken lines, gang vocal warnings, cello-like synth drones, bass under the vocal | (a) half-time gives 13-15 syllable chorus lines two bars, grit removed; (b) gang warnings on the risk names; (c) drops "industrial" overlap with Track 2; (d) C minor gravity |
+| 4 | Upbeat electronic funk-rock, 108 BPM, bass guitar, syncopated guitar, acoustic drums, confident baritone, call-and-response | Neo-soul funk-rock, A major, 106 BPM, baritone lead plus bright female response voice, wah guitar, round bass, ghost-note drums, clavinet-style keys, dry upfront vocals | (a) clean pocket, dry vocals; (b) two voices make term/definition pairs literal call-and-response; (c) the album's only female voice; (d) confident A major |
+| 5 | Anthemic stadium rock, 118 BPM, commanding baritone, guitars, kick and snare, triumphant synths, gang vocals | Arena glam-rock anthem, E major, 114 BPM, stomp-clap, baritone mixed forward, gang chants with a clap on every principle, guitars under the vocal, 1980s arena energy, drier verses | (a) slower, guitars under vocal, dry verses; (b) a clap per principle makes the five-name chant the hook; (c) stomp-clap glam is unlike Tracks 4 and 6; (d) bright E major |
+| 6 | Rhythmic electronic rock anthem, 114 BPM, gritty baritone, syncopated guitars, electronic bass, powerful drums, gang vocals spelling | Hip-hop rock anthem, G major, 100 BPM, live-drum head-nod groove, half-rapped baritone, mixed male and female gang vocals on each letter, call-and-response breakdown, marching snare, dry upfront lead | (a) half-rapped delivery at 100 BPM suits the densest verses; (b) mixed gang vocals on each letter; (c) breaks the duplication with Track 1; (d) resolved G major closer |
+
+### Distinctness check (all six after the change)
+
+| # | Genre identity | Key / mode | BPM / feel | Lead voice | Signature element |
+|---|---|---|---|---|---|
+| 1 | Synth-pop rock | A minor → C major | 112, straight | Baritone, close-mic | Arpeggiated analog synths |
+| 2 | Electro-industrial dance-rock | D minor | 118, four-on-the-floor | Baritone, half-spoken | Sequencer synths, glitch percussion |
+| 3 | Cinematic dark rock | C minor | 92, half-time | Baritone, whispered/spoken lines | Cello-like drones, toms |
+| 4 | Neo-soul funk-rock | A major | 106, pocket groove | Baritone + female response | Wah guitar, clavinet-style keys |
+| 5 | Arena glam-rock | E major | 114, stomp-clap | Baritone + crowd chants | Hand claps on every principle |
+| 6 | Hip-hop rock | G major | 100, head-nod groove | Half-rapped baritone + mixed gang | Marching snare |
+
+Result: PASS. Every track has a unique genre, key, tempo/feel combination and signature element. The closest pair is Track 1 vs Track 2 (both synth-led): they differ in mode, grid (straight vs four-on-the-floor), warmth (analog warm vs cold digital) and vocal delivery, so estimated palette overlap is about 45%. The original set had two pairs at or above 65% (Track 1 vs 6 about 85%, Track 2 vs 3 about 65-70%). Five tracks still use a male baritone lead; Track 4's female response voice and Track 6's mixed gang vocals are the only vocal-identity breaks, and further variation is an option for the author (see Recommendation 7). The Layer 3 Sonic Differentiation results in each report describe the original styles; with the applied styles, Tracks 1, 2, 3 and 6 move to PASS.
+
+---
+
+## Cross-Album Patterns
+
+1. **Choruses train term recall, not scenario recognition.** Five of six choruses pair a term with a one- or two-word gloss. That supports "name the term" questions but not the applied, scenario-style questions the D685 OA is described as using. Track 6 Verse 4 ("Act as a cybersecurity analyst! / That's persona!") and its Breakdown are the only sections that rehearse mapping a situation to a term. Album scenario recognition averages 5.2/10.
+2. **Targets named but not defined in the chorus.** Structured vs unstructured (T2), the three limitation categories (T3), the four prompting environments (T5) and verbosity/tone/context/constraints (T6) each reach a chorus as a list of names only.
+3. **Late first chorus everywhere.** Every V1 is three quatrains (12 lines), so every first chorus lands about 48-55s after the first vocal. The intros carry an early hook signal, which keeps Hook scores at 7-9.
+4. **Catalogue verses create dead zones.** T2 (V3+V4, ~60s), T5 (V2+V3 and V4+V5) and T6 (V3+bridge) stack list verses with no chorus between them. Skip Test is the lowest advanced score album-wide (mean 5.3).
+5. **Rhyme-filler lines on a study album.** Lines that exist for a rhyme ("it might unite", "from the train", "societal demands", "establishes preparation", "neutral conditions") cost more here than in a radio song, because learners try to memorize them.
+6. **Cram risk on Latinate terms.** The longest lines (13-15 syllables) sit in T3's chorus and in T2/T6's rapid verses; the applied styles slow or loosen these tracks, but the lines themselves still need trimming.
+7. **Suno V6 compliance gaps are identical on all six.** No `[Title:]`, `[Production Direction:]`, `[Vocal Direction:]` or `[End]`; en-dash section labels (`[Verse 3 – Rapid Rhythmic Delivery]`) instead of canonical V6 event tags; call-and-response written but never notated `[Call]` / `[Response]`.
+8. **Motif strengths.** "Find the patterns" (T1-T2) and the verify/evaluate thread (T3 "Verify the facts", T4 "Test the answer, evaluate", T5 "Evaluate quality") are consistent callbacks. T3's "Confidence isn't evidence" answering T2's confident outro, and T5's countdown handing to T6's acronym, are the strongest transitions.
+9. **Motif conflicts.** T1 "Summarization makes abbreviations" vs T6 "Text summarization — condense the meaning!"; T4 "Tell the model what you want to hear!" vs T3 "Never trust the answer blind"; T5's five principles vs T6's five components with nothing separating them.
+
+---
+
+## Educational Accuracy Flags (all tracks)
+
+Severity: HIGH = teaches something wrong or blurs a target distinction; MEDIUM = partial or misleading; LOW = filler or wording.
+
+| Track | Line | Issue | Severity |
+|---|---|---|---|
+| 1 | "Summarization makes abbreviations" | Wrong: summarization condenses meaning; contradicts T6 | HIGH |
+| 1 | "Human-level thought it might unite" | Rhyme filler; narrow = weak AI and general = strong/hypothetical AI synonyms never given | MEDIUM |
+| 1 | "Learning features from the train" | Meaningless filler; duplicates the pre-chorus line before it | MEDIUM |
+| 1 | "Classification labels the whole image space" | Right distinction, misused term "image space", ~13 syllables | MEDIUM |
+| 1 | "Recognizing learned behavior" | Vague description of inference | LOW |
+| 1 | "Create new content from what it trained!" | Agent inverted (a model is trained on data) | LOW |
+| 1 | "Sentiment detects emotional tone" | Task is sentiment analysis | LOW |
+| 2 | "Larger datasets help models train right" | Ignores data quality; conflicts with T3's bias verse | MEDIUM |
+| 2 | "Without rebuilding every layer" | Full fine-tuning can update all layers; what it avoids is training from scratch | MEDIUM |
+| 2 | "Scientific research — analyze discoveries" | Filler | LOW |
+| 2 | "Audio, text and human faces" | "Faces" stands in for images for the rhyme | LOW |
+| 2 | Structured vs unstructured only | Semi-structured not covered; unverifiable without L-1.2 | UNVERIFIED |
+| 3 | Three categories named, never filled; "practical limitations" vs lesson's "practical challenges" | Cannot answer "which category is X"; inconsistent term | HIGH |
+| 3 | "AI drift — performance degradation!" | Symptom without cause (data or conditions change over time) | MEDIUM |
+| 3 | "Makes unequal outcomes multiply" | Broken rhyme, overstatement | LOW |
+| 3 | "Optimization! / When engagement defeats integrity!" | Should be engagement optimization | LOW |
+| 3 | GANs tied to authorship/IP | IP concern applies to all generative AI | LOW |
+| 4 | "Tell the model what you want to hear!" | Wrong goal for prompt specificity; conflicts with T3 | HIGH |
+| 4 | "To produce the answers we have returned" | Agent inverted | MEDIUM |
+| 4 | "Wrong return policy for a purchase? / False positive!" | Does not show what was wrongly accepted | MEDIUM |
+| 4 | "Backpropagation corrects predictions" | Loose; backprop assigns error to weights | LOW |
+| 4 | FP and TN only | FN/TP absent; unverifiable whether the lesson covers them | UNVERIFIED |
+| 5 | "Give direction — define the goal!" | Source: describe desired style or reference a persona | MEDIUM |
+| 5 | "Divide labor — break it down!" | Source: split into multiple chained steps | MEDIUM |
+| 5 | "Error handling strengthens precision" | Error handling improves reliability, not precision | MEDIUM |
+| 5 | "Specify format — output control!" | Correct but vague (no list/table/JSON) | LOW |
+| 5 | "From initial question to information" | Filler | LOW |
+| 6 | Input vs Additional Information vs "context" | Input Content is also called context; song gives "context" to Additional Information and the bridge | HIGH |
+| 6 | "P — Persona — who you are!" | Persona is the model's role, not the user | MEDIUM |
+| 6 | "Pre-warming establishes preparation" | Circular filler; term unverifiable | MEDIUM |
+| 6 | "Positive, negative, neutral conditions" | Should be labels/classes | LOW |
+| 6 | "Identify their classifications" | Filler | LOW |
+
+Concrete 2-3 line fixes for every flag are in the per-track reports (Flagged Issues, Minor Notes and Exam Readiness).
+
+---
+
+## Exam Alignment (secondary-source, not official)
+
+| # | Concepts checked | Match to public course material | Scenario recognition | Highest-value exam fix |
+|---|---|---|---|---|
+| 1 | Learning types; regression/classification/clustering; narrow vs general AI; NLP/CV/robotics | Learning types and ML tasks correct; summarization wrong; weak/strong AI synonyms missing | 4/10 | Fix summarization; add scenario couplets per learning type ("Group the shoppers, no tags known? / Unsupervised — patterns shown!") |
+| 2 | Data types; pre-training vs fine-tuning; real-time; capabilities and industries | Mostly correct; two misleading lines (E1, E2) | 4/10 | Scenario sort in final chorus ("Sales in a table? Structured! / Reviews and photos? Unstructured!") |
+| 3 | Hallucination, drift, bias, adversarial; three limitation categories | Risks correct; categories (fundamental = training data, common sense, emotional sense; practical = bias, ethics, nuance; societal = reliance, bubbles, echo chambers, optimization vs integrity, privacy/security, IP) never mapped | 5/10 | Sung category sort ("Training limits — fundamental! / Bias, ethics — practical! / Bubbles, privacy — societal!") |
+| 4 | Temperature; FP vs TN; prompt steps; model selection | Correct except the "want to hear" hook line and FP example | 6/10 | Replace the hook line; scenario FP ("Bot approves a return past ninety days? / False positive!") |
+| 5 | Five principles (Phoenix & Taylor) | Names match; Give Direction and Divide Labor glosses partial | 4/10 | "Give direction — style or persona, set the role!" / "Divide labor — chain the steps, break it down!" plus one scenario per principle |
+| 6 | PIIOA anatomy; task trio; verbosity/tone/context/constraints | Components match; context boundary blurred | 8/10 | "I — Input — content, the context you give!" / "A — Additional — constraints and background!" |
+
+---
+
+## Top Album-Wide Recommendations (priority order)
+
+1. **Fix the four HIGH accuracy flags first** (T1 summarization, T3 category sort, T4 "want to hear", T6 context boundary). Each is one to four lines and each removes something an applied exam question could punish.
+2. **Add scenario lines to every chorus or post-chorus, using T6 Verse 4 as the model.** One "situation? → term!" line per memorization target lifts album scenario recognition from about 5 to about 7-8 and is the single biggest exam-readiness gain.
+3. **Put each target's distinguishing feature in a chorus, not just its name** (T2 structured vs unstructured, T3 categories, T5 environments, T6 verbosity/tone/context/constraints).
+4. **Cut catalogue verses and break up back-to-back verse runs** (T2 V3+V4, T5 V2-V5, T6 V3+bridge; trim every V1 to 8 lines). Shorter songs mean more repetitions per study hour and fewer dead zones.
+5. **Render with the applied styles** (key, vocal forward, distinct identity per lesson), then check term intelligibility on the densest lines before any lyric revision.
+6. **Add the V6 compliance elements on all six:** `[Title:]`, `[Production Direction:]`, `[Vocal Direction:]`, `[End]`, canonical V6 section/event tags, and `[Call]` / `[Response]` notation where call-and-response is written.
+7. **Separate the two five-item lists** with one line in T5's outro or T6's intro ("Principles guide how you prompt / Components build what you send"), and consider a further vocal-identity break (for example a female lead on one more track) if renders still blur together.

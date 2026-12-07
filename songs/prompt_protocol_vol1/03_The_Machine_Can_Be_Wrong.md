@@ -2,11 +2,16 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-1.3 — Fundamental Limitations of AI (fundamental limitations, practical challenges, societal implications, security and responsible AI use)
-> Source: author-supplied lyrics and style prompt, transcribed verbatim (formatting artifacts only removed).
+> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
 ## STYLE PROMPT:
+Cinematic dark rock, C minor, 92 BPM, half-time groove, low male baritone with clear diction mixed upfront, whispered close-mic spoken lines, gang vocal warnings on the hook, brooding cello-like synth drones, heavy bass kept under the vocal, tom-heavy drums, sparse verses and huge choruses, cavernous reverb on chorus only
+
+**Why changed:** Slows to 92 BPM half-time and drops the gritty, distorted mix so the 13-15 syllable chorus lines are intelligible, adds a key, and removes the "industrial" overlap with Track 2.
+
+### Original style prompt (author)
 Dark industrial alternative rock, 96 BPM, 4/4, deep gritty male baritone, ominous synthesizers, heavy distorted bass, powerful drums, clear storytelling verses, dramatic warning-themed chorus, layered low male backing vocals, deliberate pronunciation of technical concepts, increasing intensity.
 
 ---

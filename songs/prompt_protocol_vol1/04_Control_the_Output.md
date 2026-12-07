@@ -2,11 +2,16 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-2.1 — Exploring Chatbot Prompt Basics (interfaces, specific prompt design, model selection, temperature, false positives and true negatives)
-> Source: author-supplied lyrics and style prompt, transcribed verbatim (formatting artifacts only removed).
+> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
 ## STYLE PROMPT:
+Funk-rock with neo-soul flavor, A major, 106 BPM, 4/4 pocket groove, warm male baritone lead, bright female response voice answering each definition, wah-tinged rhythm guitar, round bass guitar, crisp drums with ghost notes, clavinet-style keys, 2010s neo-funk production, dry upfront vocals
+
+**Why changed:** Adds a key and a female response voice so every term/definition pair is a literal call-and-response, giving the album its most distinct identity.
+
+### Original style prompt (author)
 Upbeat electronic funk-rock, 108 BPM, 4/4, rhythmic bass guitar, syncopated electric guitar, tight acoustic drums, modern synthesizers, confident male baritone, conversational verses, infectious repetitive chorus, call-and-response vocals emphasizing definitions, clean production.
 
 ---

@@ -4,18 +4,18 @@ D685 – Practical Applications of Prompt: Study Album (WGU)
 
 Six educational songs, one per course lesson. Per the author, the lyrics prioritize memorization, terminology recognition, and distinguishing similar concepts. Each song has a distinct musical identity, repetitive choruses reinforce key concepts, and verses carry supporting material.
 
-Song files hold the author's lesson ID, Suno style prompt and lyrics verbatim; only formatting artifacts were removed. The lesson source files (L-1.1.txt etc.) are not available in this repo.
+Song files hold the author's lesson ID and lyrics verbatim; only formatting artifacts were removed. Each style prompt has been replaced with the critic's recommended style (chosen for term intelligibility, chorus memorability, distinct per-lesson identity and a stated key; see `analysis/prompt_protocol_vol1/`), and the author's original style prompt is kept directly below it in each file. The lesson source files (L-1.1.txt etc.) are not available in this repo.
 
 ## Tracks
 
-| Track | Lesson | Song title | Musical style | File |
-| --- | --- | --- | --- | --- |
-| 1 | L-1.1 | The Artificial Mind | Electronic rock | [01_The_Artificial_Mind.md](01_The_Artificial_Mind.md) |
-| 2 | L-1.2 | Data Is the Fuel | Industrial synth-rock | [02_Data_Is_the_Fuel.md](02_Data_Is_the_Fuel.md) |
-| 3 | L-1.3 | The Machine Can Be Wrong | Dark alternative rock | [03_The_Machine_Can_Be_Wrong.md](03_The_Machine_Can_Be_Wrong.md) |
-| 4 | L-2.1 | Control the Output | Funk-rock | [04_Control_the_Output.md](04_Control_the_Output.md) |
-| 5 | L-3.1 | The Five Principles | Anthemic stadium rock | [05_The_Five_Principles.md](05_The_Five_Principles.md) |
-| 6 | L-4.1 | P-I-I-O-A | Rhythmic electronic rock | [06_PIIOA.md](06_PIIOA.md) |
+| Track | Lesson | Song title | Musical style | Original style | File |
+| --- | --- | --- | --- | --- | --- |
+| 1 | L-1.1 | The Artificial Mind | Synth-pop rock (A minor to C major, 112 BPM) | Electronic rock | [01_The_Artificial_Mind.md](01_The_Artificial_Mind.md) |
+| 2 | L-1.2 | Data Is the Fuel | Electro-industrial dance-rock (D minor, 118 BPM) | Industrial synth-rock | [02_Data_Is_the_Fuel.md](02_Data_Is_the_Fuel.md) |
+| 3 | L-1.3 | The Machine Can Be Wrong | Cinematic dark rock (C minor, 92 BPM half-time) | Dark alternative rock | [03_The_Machine_Can_Be_Wrong.md](03_The_Machine_Can_Be_Wrong.md) |
+| 4 | L-2.1 | Control the Output | Neo-soul funk-rock with female response voice (A major, 106 BPM) | Funk-rock | [04_Control_the_Output.md](04_Control_the_Output.md) |
+| 5 | L-3.1 | The Five Principles | Arena glam-rock stomp-clap anthem (E major, 114 BPM) | Anthemic stadium rock | [05_The_Five_Principles.md](05_The_Five_Principles.md) |
+| 6 | L-4.1 | P-I-I-O-A | Hip-hop rock anthem (G major, 100 BPM) | Rhythmic electronic rock | [06_PIIOA.md](06_PIIOA.md) |
 
 ## Album study reference (author's stated memorization targets)
 
