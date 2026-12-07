@@ -2,11 +2,16 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-1.2 — Data and Core AI Capabilities (data structures, fine-tuning, core AI capabilities and industry applications)
-> Source: author-supplied lyrics and style prompt, transcribed verbatim (formatting artifacts only removed).
+> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
 ## STYLE PROMPT:
+Electro-industrial dance-rock, D minor, 118 BPM, four-on-the-floor kick, half-spoken male baritone verses mixed upfront, call-and-response gang chants on the hook, arpeggiated sequencer synths, saturated bass kept below the vocal, glitch percussion accents, cold digital production, wide stereo synths, minimal reverb
+
+**Why changed:** (a) vocal above the bass, no distortion wall; (b) two-part call-and-response hook; (c) dance grid separates it from Track 3; (d) cold D minor
+
+### Original style prompt (author)
 Industrial synth-rock, 120 BPM, 4/4, rhythmic male baritone, mechanical percussion, pulsing synthesizers, distorted bass, crisp vocal articulation, powerful repetitive chorus, call-and-response backing vocals, futuristic technological atmosphere, minimal instrumental breaks.
 
 ---

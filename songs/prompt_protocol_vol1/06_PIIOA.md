@@ -2,11 +2,16 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-4.1 — Introduction to the Anatomy of a Prompt (prompt anatomy, verbosity, tone, factual responses, summarization, extraction, classification, context and constraints)
-> Source: author-supplied lyrics and style prompt, transcribed verbatim (formatting artifacts only removed).
+> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
 ## STYLE PROMPT:
+Hip-hop rock anthem, G major, 100 BPM, head-nod live-drum groove, rhythmic half-rapped male baritone verses, mixed male and female gang vocals shouting each letter, call-and-response breakdown, punchy clean electric guitar riffs, deep electronic bass, marching snare accents, modern hip-hop rock production, dry upfront lead vocal
+
+**Why changed:** (a) half-rapped delivery at 100 BPM suits the densest verses; (b) mixed gang vocals on each letter; (c) breaks the duplication with Track 1; (d) resolved G major closer
+
+### Original style prompt (author)
 Rhythmic electronic rock anthem, 114 BPM, 4/4, gritty articulate male baritone, syncopated electric guitars, electronic bass, powerful drums, extremely catchy mnemonic chorus, layered gang vocals spelling P-I-I-O-A, alternating melodic and rhythmic vocal delivery, energetic educational anthem, minimal instrumental breaks.
 
 ---

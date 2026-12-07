@@ -28,7 +28,7 @@ Per-track reports:
 | 6 | P-I-I-O-A | 7.1 | 6.4 | MISMATCHED (4 SUBOPTIMAL) | 7.0-8.4: revise (Stage 3) | 8/10 | "Context" assigned to Additional Information, never to Input Content |
 | | **Album mean** | **6.5** | **6.1** | | No track clears 8.5 | **5.2/10** | |
 
-No Album-Context check returned FAIL, so no override applies. The Suno verdicts describe the author's original style prompts; recommended replacements are listed under Recommended Style Changes; the song files keep the author's prompts. "MISMATCHED" for Tracks 1 and 6 comes from the four-SUBOPTIMAL counting rule (omissions and the Track 1 / Track 6 palette duplication), not from a style that fights the lyrics.
+No Album-Context check returned FAIL, so no override applies. The Suno verdicts describe the author's original style prompts; the recommended replacements were applied to the song files at the user's request, with the originals preserved in each file (see Style Changes). All scores in this summary and the reports describe the author's original styles. "MISMATCHED" for Tracks 1 and 6 comes from the four-SUBOPTIMAL counting rule (omissions and the Track 1 / Track 6 palette duplication), not from a style that fights the lyrics.
 
 **Reading the gate:** four tracks fall below 7.0, which under the methodology means "return to concept". For this album that means a structural rebuild of the verses around the memorization targets and scenarios, not a new topic. Each report's Decision Gate gives the brief. Track 6's structure (define, relate, apply in a scenario, quiz, recap) is the template.
 
@@ -36,9 +36,9 @@ No Album-Context check returned FAIL, so no override applies. The Suno verdicts 
 
 ## Character-Limit Status
 
-Counted with a Python script over the lyrics as given in each song file (everything after `## LYRICS:`, stripped, section tags included). Style counts are the full style prompt strings: the author's prompt from each song file and the recommended Option B from each report.
+Counted with a Python script over the lyrics as given in each song file (everything after `## LYRICS:`, stripped, section tags included). Style counts are the full style prompt strings.
 
-| # | Lyrics chars (limit 5000) | Lyrics chars without blank lines | Sung lines | Est. length (lines x 2.5s + intro) | Original style chars | Recommended style chars (limit 1000) | Status |
+| # | Lyrics chars (limit 5000) | Lyrics chars without blank lines | Sung lines | Est. length (lines x 2.5s + intro) | Original style chars | Applied style chars (limit 1000) | Status |
 |---|---|---|---|---|---|---|---|
 | 1 | 2,647 | 2,629 | 80 | ~3:40 | 296 | 361 | PASS |
 | 2 | 2,896 | 2,874 | 90 | ~4:05 | 275 | 317 | PASS |
@@ -51,11 +51,11 @@ All six are under 5000 even after adding the missing `[Title:]`, `[Production Di
 
 ---
 
-## Recommended Style Changes (not applied to `songs/prompt_protocol_vol1/`)
+## Style Changes (applied to `songs/prompt_protocol_vol1/` at the user's request)
 
-Priorities for "better", in order: (a) intelligibility of dense technical terms, (b) chorus mnemonic memorability, (c) a distinct sonic identity per lesson, (d) a key that fits the lesson's tone, (e) Suno V6 conventions (style = the WHAT, genre first, no artist or gear names, ≤1000 chars). No original scored OPTIMAL, so each report recommends its better alternative (Option B in all six). The song files keep the author's style prompts and lyrics unchanged; adopting these styles is the author's decision.
+Priorities for "better", in order: (a) intelligibility of dense technical terms, (b) chorus mnemonic memorability, (c) a distinct sonic identity per lesson, (d) a key that fits the lesson's tone, (e) Suno V6 conventions (style = the WHAT, genre first, no artist or gear names, ≤1000 chars). No original scored OPTIMAL, so each track takes the better alternative from its report (Option B in all six). At the user's request these styles were applied to the song files; the author's original is preserved below the new style in each file, and lyrics are unchanged. Scores elsewhere in this summary describe the original styles.
 
-| # | Original style (author) | Recommended style | Reason (priority) |
+| # | Original style (author) | New style (applied) | Reason (priority) |
 |---|---|---|---|
 | 1 | Modern electronic rock, 112 BPM, clear male baritone, driving electronic bass, rhythmic guitars, punchy drums | Synth-pop rock, A minor verses to C major chorus, 112 BPM, warm baritone mixed forward, close-mic verses, gang vocals on key terms, arpeggiated synths, clean guitars, 1980s-inspired textures | (a) clean mix and forward close-mic lead; (b) gang vocals on the learning-type terms; (c) breaks the duplication with Track 6; (d) minor-to-major marks verse detail vs chorus concept |
 | 2 | Industrial synth-rock, 120 BPM, rhythmic baritone, mechanical percussion, pulsing synths, distorted bass | Electro-industrial dance-rock, D minor, 118 BPM, four-on-the-floor, half-spoken verses mixed upfront, call-and-response gang chants, sequencer synths, bass below the vocal, minimal reverb | (a) vocal above the bass, no distortion wall; (b) two-part call-and-response hook; (c) dance grid separates it from Track 3; (d) cold D minor |
@@ -64,7 +64,7 @@ Priorities for "better", in order: (a) intelligibility of dense technical terms,
 | 5 | Anthemic stadium rock, 118 BPM, commanding baritone, guitars, kick and snare, triumphant synths, gang vocals | Arena glam-rock anthem, E major, 114 BPM, stomp-clap, baritone mixed forward, gang chants with a clap on every principle, guitars under the vocal, 1980s arena energy, drier verses | (a) slower, guitars under vocal, dry verses; (b) a clap per principle makes the five-name chant the hook; (c) stomp-clap glam is unlike Tracks 4 and 6; (d) bright E major |
 | 6 | Rhythmic electronic rock anthem, 114 BPM, gritty baritone, syncopated guitars, electronic bass, powerful drums, gang vocals spelling | Hip-hop rock anthem, G major, 100 BPM, live-drum head-nod groove, half-rapped baritone, mixed male and female gang vocals on each letter, call-and-response breakdown, marching snare, dry upfront lead | (a) half-rapped delivery at 100 BPM suits the densest verses; (b) mixed gang vocals on each letter; (c) breaks the duplication with Track 1; (d) resolved G major closer |
 
-### Distinctness check (all six with the recommended styles)
+### Distinctness check (all six after the change)
 
 | # | Genre identity | Key / mode | BPM / feel | Lead voice | Signature element |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@ Priorities for "better", in order: (a) intelligibility of dense technical terms,
 | 5 | Arena glam-rock | E major | 114, stomp-clap | Baritone + crowd chants | Hand claps on every principle |
 | 6 | Hip-hop rock | G major | 100, head-nod groove | Half-rapped baritone + mixed gang | Marching snare |
 
-Result: PASS. Every track has a unique genre, key, tempo/feel combination and signature element. The closest pair is Track 1 vs Track 2 (both synth-led): they differ in mode, grid (straight vs four-on-the-floor), warmth (analog warm vs cold digital) and vocal delivery, so estimated palette overlap is about 45%. The original set had two pairs at or above 65% (Track 1 vs 6 about 85%, Track 2 vs 3 about 65-70%). Five tracks still use a male baritone lead; Track 4's female response voice and Track 6's mixed gang vocals are the only vocal-identity breaks, and further variation is an option for the author (see Recommendation 7). The Layer 3 Sonic Differentiation results in each report describe the original styles; with the recommended styles, Tracks 1, 2, 3 and 6 would move to PASS.
+Result: PASS. Every track has a unique genre, key, tempo/feel combination and signature element. The closest pair is Track 1 vs Track 2 (both synth-led): they differ in mode, grid (straight vs four-on-the-floor), warmth (analog warm vs cold digital) and vocal delivery, so estimated palette overlap is about 45%. The original set had two pairs at or above 65% (Track 1 vs 6 about 85%, Track 2 vs 3 about 65-70%). Five tracks still use a male baritone lead; Track 4's female response voice and Track 6's mixed gang vocals are the only vocal-identity breaks, and further variation is an option for the author (see Recommendation 7). The Layer 3 Sonic Differentiation results in each report describe the original styles; with the applied styles, Tracks 1, 2, 3 and 6 move to PASS.
 
 ---
 
@@ -86,7 +86,7 @@ Result: PASS. Every track has a unique genre, key, tempo/feel combination and si
 3. **Late first chorus everywhere.** Every V1 is three quatrains (12 lines), so every first chorus lands about 48-55s after the first vocal. The intros carry an early hook signal, which keeps Hook scores at 7-9.
 4. **Catalogue verses create dead zones.** T2 (V3+V4, ~60s), T5 (V2+V3 and V4+V5) and T6 (V3+bridge) stack list verses with no chorus between them. Skip Test is the lowest advanced score album-wide (mean 5.3).
 5. **Rhyme-filler lines on a study album.** Lines that exist for a rhyme ("it might unite", "from the train", "societal demands", "establishes preparation", "neutral conditions") cost more here than in a radio song, because learners try to memorize them.
-6. **Cram risk on Latinate terms.** The longest lines (13-15 syllables) sit in T3's chorus and in T2/T6's rapid verses; the recommended styles would slow or loosen these tracks, but the lines themselves still need trimming.
+6. **Cram risk on Latinate terms.** The longest lines (13-15 syllables) sit in T3's chorus and in T2/T6's rapid verses; the applied styles slow or loosen these tracks, but the lines themselves still need trimming.
 7. **Suno V6 compliance gaps are identical on all six.** No `[Title:]`, `[Production Direction:]`, `[Vocal Direction:]` or `[End]`; en-dash section labels (`[Verse 3 – Rapid Rhythmic Delivery]`) instead of canonical V6 event tags; call-and-response written but never notated `[Call]` / `[Response]`.
 8. **Motif strengths.** "Find the patterns" (T1-T2) and the verify/evaluate thread (T3 "Verify the facts", T4 "Test the answer, evaluate", T5 "Evaluate quality") are consistent callbacks. T3's "Confidence isn't evidence" answering T2's confident outro, and T5's countdown handing to T6's acronym, are the strongest transitions.
 9. **Motif conflicts.** T1 "Summarization makes abbreviations" vs T6 "Text summarization — condense the meaning!"; T4 "Tell the model what you want to hear!" vs T3 "Never trust the answer blind"; T5's five principles vs T6's five components with nothing separating them.
@@ -155,6 +155,6 @@ Concrete 2-3 line fixes for every flag are in the per-track reports (Flagged Iss
 2. **Add scenario lines to every chorus or post-chorus, using T6 Verse 4 as the model.** One "situation? → term!" line per memorization target lifts album scenario recognition from about 5 to about 7-8 and is the single biggest exam-readiness gain.
 3. **Put each target's distinguishing feature in a chorus, not just its name** (T2 structured vs unstructured, T3 categories, T5 environments, T6 verbosity/tone/context/constraints).
 4. **Cut catalogue verses and break up back-to-back verse runs** (T2 V3+V4, T5 V2-V5, T6 V3+bridge; trim every V1 to 8 lines). Shorter songs mean more repetitions per study hour and fewer dead zones.
-5. **Adopt and render the recommended styles** (key, vocal forward, distinct identity per lesson), then check term intelligibility on the densest lines before any lyric revision.
+5. **Render with the applied styles** (key, vocal forward, distinct identity per lesson), then check term intelligibility on the densest lines before any lyric revision.
 6. **Add the V6 compliance elements on all six:** `[Title:]`, `[Production Direction:]`, `[Vocal Direction:]`, `[End]`, canonical V6 section/event tags, and `[Call]` / `[Response]` notation where call-and-response is written.
 7. **Separate the two five-item lists** with one line in T5's outro or T6's intro ("Principles guide how you prompt / Components build what you send"), and consider a further vocal-identity break (for example a female lead on one more track) if renders still blur together.

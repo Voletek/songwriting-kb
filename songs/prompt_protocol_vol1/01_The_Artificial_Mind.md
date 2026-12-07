@@ -2,11 +2,16 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-1.1 — Exploring AI (AI categories, machine learning, neural networks and AI applications)
-> Source: author-supplied lyrics and style prompt, transcribed verbatim (formatting artifacts only removed).
+> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
 ## STYLE PROMPT:
+Synth-pop rock, A minor verses lifting to C major chorus, 112 BPM, 4/4, warm male baritone mixed forward, close-mic spoken-sung verses, layered harmony chorus with gang vocals on key terms, arpeggiated analog synths, pulsing electronic bass, clean chorus guitars, tight electronic drums, 1980s-inspired synth textures with modern mix, airy reverb on chorus only
+
+**Why changed:** (a) clean mix and forward close-mic lead; (b) gang vocals on the learning-type terms; (c) breaks the duplication with Track 6; (d) minor-to-major marks verse detail vs chorus concept
+
+### Original style prompt (author)
 Modern electronic rock, 112 BPM, 4/4, clear male baritone vocals, driving electronic bass, rhythmic electric guitars, punchy drums, memorable melodic chorus, articulate educational lyrics, layered backing vocals emphasizing technical terminology, gradual instrumental build, catchy and energetic.
 
 ---

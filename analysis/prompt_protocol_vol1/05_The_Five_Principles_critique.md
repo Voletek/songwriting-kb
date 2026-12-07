@@ -93,7 +93,9 @@ Reasoning: Stomp-clap gives each principle a physical beat to attach to (kinesth
 Expected improvement: Stronger chant memorability and clearer separation from the album closer.
 Slider recommendation: Weirdness 35% / Style Influence 80% / Audio Influence N/A
 
-### Recommended Style Prompt
+### Recommended Style Prompt (applied to song file at the user's request)
+
+Applied to the song file at the user's request; the author's original style prompt is preserved directly below it. Scores in this report describe the author's original style.
 
 **Choice:** Option B.
 **Why (study-album priorities):** (a) 114 BPM, a forward lead, guitars kept under the vocal and drier verses protect "reproducibility", "methodologies" and "retrieval criteria"; (b) stomp-clap gang chants with a clap on every principle make the five-name list the hook more strongly than Option A; (c) 1980s arena glam with stomp-clap is distinct from Track 4's funk and Track 6's hip-hop rock, where Option A's 2000s arena rock sits closer to the original's generic stadium sound; (d) E major is bright and triumphant for an anthem; (e) genre first, no artist or gear names, under 400 characters.
@@ -243,7 +245,7 @@ Principles checked against Phoenix & Taylor's published definitions (secondary-s
    Current: "Anthemic stadium rock, 118 BPM, ..."; `[Verse 4 – Databases]`.
    Why: Key and era omissions leave color to chance; content labels inside section tags are not V6 instructions.
    Fix:
-   a) Option B (recommended): arena glam-rock, E major, 114 BPM stomp-clap; Option A (D major) is the fallback.
+   a) Option B (applied to the song file at the user's request): arena glam-rock, E major, 114 BPM stomp-clap; Option A (D major) is the fallback.
    b) Use plain `[Verse 2]` etc. and add the tags in the Compliance Checklist.
 
 ### Minor Notes
@@ -261,7 +263,7 @@ Principles checked against Phoenix & Taylor's published definitions (secondary-s
 2. Restructure V2-V5 into one 16-line environment verse with chant markers and move a chorus or the bridge between them (Structure +2, Skip Test +3).
 3. Add one scenario line per principle and one line separating principles from Track 6's components (scenario recognition 4 to about 7; Motif to CORRECT).
 4. Fix E6 and E9 and trim filler in V1 (Lyrics +1).
-5. Style: Adopt Option B; add compliance tags and plain section labels.
+5. Style: Option B is now applied in the song file at the user's request; add compliance tags and plain section labels.
 
 ---
 
