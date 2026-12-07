@@ -31,6 +31,8 @@ Per-track re-critiques (v3):
 [05](05_The_Five_Principles_critique_v3.md) ·
 [06](06_PIIOA_critique_v3.md)
 
+Bonus Track 7 critique: [07](07_Read_the_Question_critique.md)
+
 Lesson audit: [LESSON_ACCURACY_AUDIT.md](LESSON_ACCURACY_AUDIT.md) (v2 findings, v3 re-audit, v3 coverage table) · Lesson source: [D685_lesson_extract.md](D685_lesson_extract.md)
 
 ---
@@ -50,6 +52,9 @@ Lesson audit: [LESSON_ACCURACY_AUDIT.md](LESSON_ACCURACY_AUDIT.md) (v2 findings,
 | 5 | The Five Principles | 6.3 | 7.3 | **7.5** | 6.0 / 7.0 / 7.2 | 4 / 7 / 9 | 62% → 96% | 4,118 | Yes (no margin) | No |
 | 6 | P-I-I-O-A | 7.1 | 7.8 | **7.8** | 6.4 / 7.2 / 7.2 | 8 / 9 / 9 | 65% → 97% | 4,691 | Yes | No |
 | | **Album mean** | **6.5** | **7.5** | **7.7** | **6.1 / 7.1 / 7.2** | **5.2 / 7.7 / 8.8** | **62% → 96%** | | 6 of 6 | 0 of 6 |
+| 7 (bonus) | Read the Question | n/a | n/a | **7.8** (draft 7.7) | 7.4 (draft 7.2) | 8 | n/a (test-taking track) | 4,649 | Yes | No |
+
+**Bonus Track 7:** "Read the Question" (indie folk-pop, F major, 96 BPM, female alto lead) is about taking the objective assessment, not a single lesson, so it has no v1/v2 history and is not counted in the album mean. Its first draft scored Core 7.7, below the 8.0 bar set for it; one revision pass (a chant chorus splitting the 31-line drill block, a conflicting guitar tag moved to the Bridge, and "The last line tells you what they want" softened to "The ask is often in the last line") raised it to **7.8** (Advanced 7.2 → 7.4). Scenario recognition is 8/10: all process steps, all four distractor patterns and all 21 cue → answer pairs are sung. Lyrics 4,649 of 5,000 chars (over the 4,500 comfort line), style 339 of 1,000. Report: [07_Read_the_Question_critique.md](07_Read_the_Question_critique.md); first draft: [originals/07_draft.md](originals/07_draft.md); tips sheet: [TEST_TIPS.md](../../songs/prompt_protocol_vol1/TEST_TIPS.md).
 
 Lesson coverage was first measured on v2 (the lesson extract arrived after v1), so v1 has no coverage figure. Coverage % = (COVERED + ½ PARTIAL) / items, from the coverage tables in LESSON_ACCURACY_AUDIT.md.
 

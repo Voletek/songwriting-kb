@@ -16,6 +16,9 @@ Song files hold the author's lesson ID and the v3 lyrics. v2 was revised at the 
 | 4 | L-2.1 | Control the Output | Neo-soul funk-rock with female response voice (A major, 106 BPM) | Funk-rock | [04_Control_the_Output.md](04_Control_the_Output.md) |
 | 5 | L-3.1 | The Five Principles | Arena glam-rock stomp-clap anthem (E major, 114 BPM) | Anthemic stadium rock | [05_The_Five_Principles.md](05_The_Five_Principles.md) |
 | 6 | L-4.1 | P-I-I-O-A | Hip-hop rock anthem (G major, 100 BPM) | Rhythmic electronic rock | [06_PIIOA.md](06_PIIOA.md) |
+| 7 (bonus) | All six (test-taking) | Read the Question | Indie folk-pop with female alto lead (F major, 96 BPM) | none (new track) | [07_Read_the_Question.md](07_Read_the_Question.md) |
+
+Track 7 is a bonus track about taking the D685 objective assessment: a five-step reading process, four distractor patterns and cue-word → answer drills for scenario-based multiple-choice questions. Its companion one-page tips sheet is [TEST_TIPS.md](TEST_TIPS.md), and its song brief is [07_Read_the_Question.brief.md](07_Read_the_Question.brief.md). The process steps and distractor patterns are general test strategy; every concept cue is checked against the lesson extract. The track contains no exam items.
 
 ## Album study reference (author's stated memorization targets)
 
