@@ -2,7 +2,7 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-1.1 — Exploring AI (AI categories, machine learning, neural networks and AI applications)
-> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
+> Source: author-supplied lyrics, revised in the v2 study-accuracy pass against the critique reports in `analysis/prompt_protocol_vol1/`; the author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
@@ -18,35 +18,41 @@ Modern electronic rock, 112 BPM, 4/4, clear male baritone vocals, driving electr
 
 ## LYRICS:
 
-[Intro – Electronic Pulse]
+[Title: The Artificial Mind]
+[Production Direction: verses lean and close with synth arp and bass, pre-chorus builds, chorus opens wide with layered harmonies, post-chorus drops to drums and bass for the call-and-response quiz, second chorus adds synth lead, bridge strips to kick and arp, final chorus full band, outro fades]
+[Vocal Direction: warm baritone lead, every technical term fully pronounced, spoken-sung verses, gang vocals sing only the response lines in call-and-response]
+
+[Intro]
+[Instrument: Synth Pad In]
+[Vocal: Half-Spoken]
 Learn, predict, recognize
 Find the patterns, classify
 Solve a problem, make a choice
 Understand the human voice
 
 [Verse 1]
+[Dynamic: mf]
+[Male lead, clear and restrained]
 Artificial intelligence
 Machines performing human tasks
 Learning, solving, making choices
 Understanding what we ask
 
-Narrow AI specializes
-One specific task in sight
-General AI is hypothetical
-Human-level thought it might unite
-
-Algorithms define procedures
-Models learn from input data
-Making choices and predictions
-Recognizing learned behavior
+Narrow AI, also called weak
+Does one specific task just right
+Strong or general AI — hypothetical
+Human-level, not yet in sight
 
 [Pre-Chorus]
+[Dynamic: Crescendo]
 Artificial intelligence
 Machine learning underneath
 Deep learning uses neural networks
 Finding patterns buried deep
 
 [Chorus]
+[Dynamic: Full]
+[Vocal: Gang Vocal]
 Supervised — the labels show!
 Unsupervised — find patterns unknown!
 Reinforcement — rewards and penalties!
@@ -57,7 +63,18 @@ Adjusting weights to recognize
 Generative AI creates new content
 From the patterns it internalized
 
+[Post-Chorus]
+[Instrument: Electric Guitar Out]
+[Call] Emails tagged as spam or not?
+[Response] Supervised — the labels taught!
+[Call] Group the shoppers, no tags known?
+[Response] Unsupervised — patterns shown!
+[Call] Robot learns by trial and error?
+[Response] Reinforcement — rewards make it better!
+
 [Verse 2]
+[Instrument: Electric Guitar In]
+[Dynamic: mf]
 Regression predicts numerical values
 Classification assigns a class
 Clustering groups similar data
@@ -68,12 +85,14 @@ Activation guides the flow
 Training changes weighted connections
 Learning how the patterns go
 
-Deep learning uses neural networks
-Learning features from the train
+Deep learning stacks many layers
+Finds the features on its own
 Large language models learn from text
-Generating words again
+Writing words from patterns known
 
 [Chorus]
+[Instrument: Synth Lead In]
+[Vocal: Gang Vocal]
 Supervised — the labels show!
 Unsupervised — find patterns unknown!
 Reinforcement — rewards and penalties!
@@ -84,33 +103,51 @@ Adjusting weights to recognize
 Generative AI creates new content
 From the patterns it internalized
 
-[Verse 3 – Rhythmic Delivery]
+[Post-Chorus]
+[Instrument: Electric Guitar Out]
+[Call] Emails tagged as spam or not?
+[Response] Supervised — the labels taught!
+[Call] Group the shoppers, no tags known?
+[Response] Unsupervised — patterns shown!
+[Call] Robot learns by trial and error?
+[Response] Reinforcement — rewards make it better!
+
+[Verse 3]
+[Vocal: Half-Spoken]
+[Feel: Half-Time]
 NLP understands human language
 Chatbots carry conversations
-Sentiment detects emotional tone
-Summarization makes abbreviations
+Sentiment analysis reads the tone
+Summaries condense the information
 
 Computer vision interprets images
-Facial recognition knows the face
-Object detection finds and locates
-Classification labels the whole image space
+Robotics handles physical tasks
+Where's the object? Detection locates
+What's the picture? Classification states
 
-Robotics performs physical actions
-Manufacturing, healthcare too
-Statistical analysis finds the patterns
-Within the data coming through
-
-[Bridge – Call and Response]
-Predictive modeling!
-Forecast what may come!
-Hypothesis testing!
-Does evidence support the claim?
-Data visualization!
-Show the patterns on display!
-Generative AI!
-Create new content from what it trained!
+[Bridge]
+[Dynamic: mp]
+[Vocal: Gang Vocal]
+[Call] Chatbot reads a customer's words?
+[Response] NLP!
+[Call] Find each car and draw the box?
+[Response] Object detection!
+[Call] One label for the whole photo?
+[Response] Image classification!
+[Call] Arm assembles parts on the line?
+[Response] Robotics!
+[Call] Predictive modeling!
+[Response] Forecast what may come!
+[Call] Hypothesis testing!
+[Response] Does evidence support the claim?
+[Call] Data visualization!
+[Response] Show the patterns on display!
+[Call] Generative AI!
+[Response] Create new content from what it's learned!
 
 [Final Chorus]
+[Transition: Stop-Time]
+[Dynamic: Fortissimo]
 Supervised — labeled information!
 Unsupervised — pattern exploration!
 Reinforcement — reward-based adaptation!
@@ -118,11 +155,14 @@ Deep learning — neural computation!
 
 NLP — communicate!
 Computer vision — recognize!
+Robotics — act and operate!
 Generative AI — create!
 Statistical models — analyze!
 
 [Outro]
+[Dynamic: Fade Out]
 Learn, predict, recognize
 Find the patterns, classify
 Artificial intelligence
 The artificial mind
+[End]

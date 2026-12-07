@@ -2,7 +2,7 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-4.1 — Introduction to the Anatomy of a Prompt (prompt anatomy, verbosity, tone, factual responses, summarization, extraction, classification, context and constraints)
-> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
+> Source: author-supplied lyrics, revised in the v2 study-accuracy pass against the critique reports in `analysis/prompt_protocol_vol1/`; the author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
@@ -18,13 +18,20 @@ Rhythmic electronic rock anthem, 114 BPM, 4/4, gritty articulate male baritone, 
 
 ## LYRICS:
 
-[Intro – Gang Chant]
+[Title: P-I-I-O-A]
+[Production Direction: head-nod live-drum groove throughout, verses half-rapped over drums and bass, pre-chorus adds marching snare, chorus full with guitar riff and gang shouts, scenario verse and breakdown strip to drums and bass for call-and-response, bridge half-time, final chorus full band, outro chant]
+[Vocal Direction: rhythmic half-rapped baritone lead, mixed male and female gang vocals shout each letter and every response line, every term fully pronounced]
+
+[Intro]
+[Vocal: Gang Vocal]
 P! I! I! O! A!
 Five components lead the way!
 P! I! I! O! A!
 Build the prompt the proper way!
 
 [Verse 1]
+[Dynamic: mf]
+[Vocal: Half-Spoken]
 Persona is the role assumed
 The identity the model takes
 An engineer, a teacher, an expert
@@ -35,30 +42,31 @@ Define the task and clarify intent
 Tell the model what to accomplish
 Be precise in what you meant
 
-Input content is the information
-The raw material you provide
-Relevant data and clear structure
-Give the model something to analyze
-
 [Pre-Chorus]
-Output format shapes the answer
-Additional information adds context
-Give the model the constraints it needs
-So the response is what you expect
+[Instrument: Snare In]
+[Dynamic: Crescendo]
+Input content is the context
+The raw material you provide
+Additional information sets the limits
+Constraints and background as a guide
 
 [Chorus]
-P — Persona — who you are!
+[Dynamic: Full]
+[Vocal: Gang Vocal]
+P — Persona — the model's role!
 I — Instructions — what to do!
-I — Input — information!
+I — Input — content, the context you give!
 O — Output — format too!
 
 A — Additional information!
-Context, boundaries, limitations!
+Constraints, boundaries, limitations!
 
 P! I! I! O! A!
 Five components lead the way!
 
 [Verse 2]
+[Dynamic: mf]
+[Vocal: Half-Spoken]
 Persona shapes communication
 Instructions define the destination
 Input content supplies the evidence
@@ -75,88 +83,99 @@ Factual responses rely on evidence
 Accuracy must be pursued
 
 [Chorus]
-P — Persona — who you are!
+[Dynamic: Full]
+[Vocal: Gang Vocal]
+P — Persona — the model's role!
 I — Instructions — what to do!
-I — Input — information!
+I — Input — content, the context you give!
 O — Output — format too!
 
 A — Additional information!
-Context, boundaries, limitations!
+Constraints, boundaries, limitations!
 
 P! I! I! O! A!
 Five components lead the way!
 
-[Verse 3 – Rapid Rhythmic Delivery]
+[Verse 3]
+[Instrument: Electric Guitar Out]
+[Call] Act as a cybersecurity analyst!
+[Response] That's persona!
+[Call] Analyze these network event logs!
+[Response] That's instructions!
+[Call] Here are the logs from the last three days!
+[Response] That's input — the context!
+[Call] Return a table of suspicious events!
+[Response] That's output!
+[Call] Exclude passwords, protect private data,
+Only use the provided information!
+[Response] That's additional information!
+
+[Breakdown]
+[Vocal: Gang Vocal]
+[Call] Who performs the task?
+[Response] Persona!
+[Call] What is the task?
+[Response] Instructions!
+[Call] What data is provided?
+[Response] Input!
+[Call] How is the answer presented?
+[Response] Output!
+[Call] What else must be considered?
+[Response] Additional information!
+
+[Verse 4]
+[Instrument: Electric Guitar In]
+[Vocal: Half-Spoken]
 Text summarization — condense the meaning!
 Code summarization — explain the logic!
 Text extraction — retrieve specific details!
 Text classification — categorize topics!
 
-Named entity recognition
-Finds the names and organizations
-People, places, dates and entities
-Identify their classifications
+Named entities — people, places, dates
+Part-of-speech — the nouns and verbs
+Sentiment — positive, negative, neutral
+Labels for the tone of words
 
-Part-of-speech tagging finds grammatical roles
-Nouns and verbs in their positions
-Sentiment analysis assigns emotional tone
-Positive, negative, neutral conditions
-
-[Bridge – Half-Time]
-Context is the surrounding information
-Pre-warming establishes preparation
-Give the background before the question
-Improve the model's interpretation
-
+[Bridge]
+[Feel: Half-Time]
+Pre-warming: give the context first
+Then you ask the question
 Chain-of-thought for structured reasoning
 Complex problems broken into steps
-Guide the task with clear instructions
-Evaluate the answers you get
 
-[Verse 4 – Scenario-Based Mnemonic]
-Act as a cybersecurity analyst!
-That's persona!
-Analyze these network event logs!
-That's instructions!
-Here are the logs from the last three days!
-That's input!
-Return a table of suspicious events!
-That's output!
-Exclude passwords, protect private data,
-Only use the provided information!
-That's additional information!
-
-[Breakdown – Gang Vocals]
-Who performs the task?
-Persona!
-What is the task?
-Instructions!
-What data is provided?
-Input!
-How is the answer presented?
-Output!
-What else must be considered?
-Additional information!
-
-[Final Chorus – Full Band]
+[Final Chorus]
+[Dynamic: Fortissimo]
 P — Persona — define the role!
 I — Instructions — define the goal!
-I — Input — provide the data!
+I — Input — provide the context!
 O — Output — specify the format!
 
 A — Additional information!
-Context, boundaries, limitations!
+Constraints, boundaries, limitations!
 
-Summarize! Extract! Classify!
-Provide the context, specify!
+[Call] Shrink the report to a paragraph?
+[Response] Summarize!
+[Call] Pull every date from the contract?
+[Response] Extract!
+[Call] Sort the tickets by topic?
+[Response] Classify!
+[Call] Too long, too short?
+[Response] Verbosity!
+[Call] Too stiff, too casual?
+[Response] Tone!
+[Call] Model doesn't know your data?
+[Response] Give it context!
+[Call] Stay under a hundred words?
+[Response] Constraints!
 
-Verbosity! Tone! Constraints!
-Factual answers, clear intent!
+Verbosity — length! Tone — style!
+Context — what you give! Constraints — the limits!
 
 P! I! I! O! A!
 Five components lead the way!
 
-[Outro – Repeated Chant]
+[Outro]
+[Vocal: Gang Vocal]
 Persona!
 Instructions!
 Input!
@@ -164,3 +183,4 @@ Output!
 Additional information!
 P-I-I-O-A!
 Build the prompt the proper way!
+[End]

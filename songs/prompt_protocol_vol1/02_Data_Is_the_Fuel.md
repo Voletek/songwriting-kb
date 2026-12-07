@@ -2,7 +2,7 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-1.2 — Data and Core AI Capabilities (data structures, fine-tuning, core AI capabilities and industry applications)
-> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
+> Source: author-supplied lyrics, revised in the v2 study-accuracy pass against the critique reports in `analysis/prompt_protocol_vol1/`; the author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
@@ -18,35 +18,41 @@ Industrial synth-rock, 120 BPM, 4/4, rhythmic male baritone, mechanical percussi
 
 ## LYRICS:
 
-[Intro – Mechanical Rhythm]
+[Title: Data Is the Fuel]
+[Production Direction: cold four-on-the-floor grid throughout, verses lean with sequencer and kick, pre-chorus adds glitch percussion, chorus full and wide, post-chorus drops to kick and bass under the call-and-response, bridge goes half-time for the industry quiz, final chorus full, outro cuts to the chant]
+[Vocal Direction: half-spoken baritone mixed above the bass, every term clear, gang chant sings only the response lines]
+
+[Intro]
+[Instrument: Arp In]
+[Vocal: Gang Vocal]
 Input! Process! Recognize!
 Find the patterns! Analyze!
 Train! Adapt! Optimize!
 Data brings the model to life!
 
 [Verse 1]
-Data is the raw material
-Feeding every model's training
-Text and images, sound and video
-Patterns hidden, information waiting
-
+[Dynamic: mf]
+[Vocal: Half-Spoken]
 Structured data, rows and columns
 Spreadsheets and databases
 Unstructured data, free-form content
-Audio, text and human faces
+Emails, audio, photos, phrases
 
-A byte is digital information
 A billion bytes, one gigabyte
 A trillion bytes, one terabyte
-Larger datasets help models train right
+Bigger isn't always better
+Clean and varied data trains it right
 
 [Pre-Chorus]
+[Dynamic: Crescendo]
 Find relationships, recognize
 Learn the features, classify
 From the pixels to the words
-Meaning from the data emerges
+From the data, meaning surges
 
 [Chorus]
+[Dynamic: Full]
+[Vocal: Gang Vocal]
 Data is the fuel!
 Patterns are the key!
 Training builds the model
@@ -57,7 +63,20 @@ Adapt and specialize!
 Without retraining from the start
 Improve the model, optimize!
 
+[Post-Chorus]
+[Dynamic: Drop]
+[Call] Sales in a table?
+[Response] Structured!
+[Call] Reviews and photos?
+[Response] Unstructured!
+[Call] Rows and columns?
+[Response] Structured!
+[Call] Emails, audio, video?
+[Response] Unstructured!
+
 [Verse 2]
+[Dynamic: mf]
+[Vocal: Half-Spoken]
 Pre-trained models hold existing knowledge
 Fine-tuning adjusts their parameters
 Weights and biases are modified
@@ -66,14 +85,11 @@ For a more specific application
 Start with broad and extensive training
 Then use smaller, focused data
 Adapt the model to a new task
-Without rebuilding every layer
-
-Real-time processing sees the changes
-Transactions flowing through the stream
-Fraud detection flags anomalies
-Recognizing suspicious activity
+Without starting from zero later
 
 [Chorus]
+[Dynamic: Full]
+[Vocal: Gang Vocal]
 Data is the fuel!
 Patterns are the key!
 Training builds the model
@@ -84,7 +100,17 @@ Adapt and specialize!
 Without retraining from the start
 Improve the model, optimize!
 
-[Verse 3 – Rapid Rhythmic Delivery]
+[Post-Chorus]
+[Dynamic: Drop]
+[Call] Train from scratch on mountains of text?
+[Response] Initial training!
+[Call] Clinic's model learns its own charts?
+[Response] Fine-tuning — no fresh start!
+[Call] Card swiped twice in different countries?
+[Response] Real-time fraud detection!
+
+[Verse 3]
+[Vocal: Half-Spoken]
 Summarize a document
 Rewrite and change its style
 Recommend a product
@@ -95,49 +121,37 @@ Recognize an object on a screen
 Generate creative content
 Help developers debug routines
 
-Automate repetitive actions
-Schedule work and organize
-AI assistants navigate applications
-Process data, execute and prioritize
-
-[Verse 4 – Industry Breakdown]
-Manufacturing — predict equipment failure
-Healthcare — analyze diagnostic data
-Retail — recommend and forecast demand
-Marketing — find the leads that matter
-
-Banking — fraud and credit scoring
-Transportation — optimize the routes
-Agriculture — robots in the fields
-Education — personalized learning tools
-
-Cybersecurity — anomalous behavior
-Environmental science — track the trends
-Scientific research — analyze discoveries
-AI assistance continues to extend
-
-[Bridge – Half-Time]
-Recognize the patterns
-Solve problems in context
-Automate the workload
-Predict what happens next
-
-Process information
-Make recommendations
-Support human decisions
-Across every occupation
+[Bridge]
+[Feel: Half-Time]
+[Vocal: Gang Vocal]
+[Call] Machine about to fail?
+[Response] Manufacturing — predictive maintenance!
+[Call] Scans to read and diagnose?
+[Response] Healthcare — diagnostic data!
+[Call] Fraud and credit scoring?
+[Response] Banking!
+[Call] What will shoppers buy next week?
+[Response] Retail — forecast demand!
+[Call] Lessons that fit each learner?
+[Response] Education — personalized learning!
+[Call] Fastest way to make deliveries?
+[Response] Transportation — optimize the routes!
 
 [Final Chorus]
-Structured! Unstructured!
-Recognize and classify!
-Real-time! Fine-tuning!
-Adapt and optimize!
+[Transition: Stop-Time]
+[Dynamic: Fortissimo]
+Rows and columns — structured!
+Text and photos — unstructured!
+Pre-train broad, then fine-tune narrow!
+Real-time — flag it as it streams!
 
 Data is the fuel!
 Patterns are the key!
 Artificial intelligence
 Turns data into capability!
 
-[Outro – Mechanical Chant]
+[Outro]
+[Vocal: Gang Vocal]
 Input! Process! Recognize!
 Train! Adapt! Optimize!
+[End]
