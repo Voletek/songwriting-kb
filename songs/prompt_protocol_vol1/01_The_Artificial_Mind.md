@@ -109,8 +109,8 @@ From the patterns in existing data
 [Response] Regression!
 [Call] Assign each item a category?
 [Response] Classification!
-[Call] Group similar items together?
-[Response] Clustering!
+[Call] Group similar items, no labels?
+[Response] Clustering — unsupervised!
 
 [Verse 3]
 [Vocal: Half-Spoken]

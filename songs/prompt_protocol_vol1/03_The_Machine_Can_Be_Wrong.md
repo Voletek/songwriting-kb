@@ -52,14 +52,14 @@ Know where human judgment can't be lost
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
-Hallucination — made-up output!
+Hallucination — false or made-up output!
 AI drift — data shifts, performance degrades!
 Bias — learned discrimination!
 Adversarial — crafted input tricks!
 
 Verify the facts, inspect the data
 Never trust the answer blind
-Human oversight and ethical guidance
+Human oversight and ethical guidelines
 Keep the judgment with humankind!
 
 [Post-Chorus]
@@ -87,14 +87,14 @@ Emotions, cognition — hard to model
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
-Hallucination — made-up output!
+Hallucination — false or made-up output!
 AI drift — data shifts, performance degrades!
 Bias — learned discrimination!
 Adversarial — crafted input tricks!
 
 Verify the facts, inspect the data
 Never trust the answer blind
-Human oversight and ethical guidance
+Human oversight and ethical guidelines
 Keep the judgment with humankind!
 
 [Verse 3]

@@ -142,6 +142,7 @@ Route the ticket: billing or tech
 [Feel: Half-Time]
 Context: the surrounding circumstances
 Preferences, previous interactions
+And situational factors
 Pre-warming: give the background first
 Then ask the question you need
 Chain of thought: ask it to show its reasoning

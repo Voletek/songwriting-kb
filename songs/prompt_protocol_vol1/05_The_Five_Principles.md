@@ -108,10 +108,12 @@ Database — schema! Research — method!
 [Dynamic: mf]
 Databases: schema and query syntax
 SQL for relational databases
-A bridge to faster data retrieval
+Prompts are communication bridges
+Faster, more efficient retrieval
 Precise criteria, like a price range
 Validation checks, error handling
 Keep it accurate and consistent
+Help users understand and engage
 
 Research: objectives and methods first
 Guide the data you collect
@@ -129,7 +131,7 @@ Cut the bias and subjectivity
 [Call] Customers who ordered last month?
 [Response] Databases — schema and query syntax!
 [Call] Same instructions across every study?
-[Response] Research — consistency, reproducibility!
+[Response] Research — reproducible!
 
 [Final Chorus]
 [Transition: Stop-Time]

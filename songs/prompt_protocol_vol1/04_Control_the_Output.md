@@ -115,7 +115,7 @@ Bot says the policy doesn't apply?
 
 [Bridge]
 [Feel: Half-Time]
-Temperature sets randomness, creativity
+Temperature sets randomness
 Higher: diverse, imaginative
 Lower settings keep it predictable
 Chat is faster and it costs less

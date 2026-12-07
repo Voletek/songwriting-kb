@@ -287,3 +287,20 @@ Out-of-scope by design (no lyric needed): L-1.1 "The Impact of AI" section and t
 6. MED/LOW wording to the exact lesson terms ("from scratch", "image classification", "query syntax", "predefined classes", "named entity recognition", "part-of-speech tagging", "practical limitations and challenges", "societal concerns and implications").
 
 v3 residual check: Step B/C re-runs this audit on the v3 lyrics and lists any residual items in its own section here.
+
+## v3 Residuals (recorded in Step B; Step C re-audit confirms)
+
+These items are not lesson contradictions. Step C carries them into the v3 coverage table and critiques.
+
+| Item | Status in v3 lyrics | Reason |
+|---|---|---|
+| Byte key term ("a unit of digital information") | MISSING | T2 sings sizes ("About a billion/trillion bytes") but not the definition; low exam weight, no line budget spent. |
+| Unsupervised learning: anomaly detection | PARTIAL | T1 sings unlabeled data and grouping ("Group similar items, no labels? / Clustering — unsupervised!"); detecting anomalies is not sung. |
+| GANs definition (deep learning, adversarial training process) | PARTIAL | T3 "GANs create a brand-new image?" covers only creating new data; the training process is not sung. |
+| Persona glossary sense | PARTIAL | T6 sings the lesson body's sense ("the role the AI assumes"); the glossary's wording is not sung, to avoid teaching two personas. |
+| Context: situational factors | COVERED in v3 | T6 bridge: "Preferences, previous interactions / And situational factors". |
+| Hallucination key term | PARTIAL | T3 chorus "Hallucination — false or made-up output!" covers incorrect and fabricated; "misleading, nonsensical" not sung. |
+| Regression scenario "Predict a number, like a price?" | FLAG: outside the lesson | True general ML knowledge; the lesson names regression only as a technique with no definition. Keep the flag in the v3 critique. |
+| T4 interface forms (text, GUI, API, voice) | PARTIAL, no scenario | v2 Remaining Issue 7, still open; recorded in ALBUM_SUMMARY.md. |
+| Education (advancements list), T3-14 internet-data reliability | MISSING | Not sung; low exam weight. |
+| Database roles (four) | COVERED in v3 | T5 V3: "Prompts are communication bridges / Faster, more efficient retrieval / ... Keep it accurate and consistent / Help users understand and engage". |

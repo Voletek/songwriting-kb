@@ -117,6 +117,12 @@ Album-wide patterns:
 8. **Still unverifiable without the lesson files:** semi-structured data (T2), false negatives and true positives (T4), the term "pre-warming" (T6).
 9. **Style notes:** T5's applied style names no bass layer (COULD IMPROVE; alternatives in its v2 report). All six styles carry 12-13 descriptors, over the Tier 3 v5.5 count heuristic that is not re-validated for V6. Five tracks still use a male baritone lead.
 
+### Remaining Issues carried into v3 (Step B)
+
+- **T4 interface forms still have no scenario.** Text-based prompts, GUIs, APIs and voice are listed but not drilled (v2 Remaining Issue 7, unfixed in v3).
+- **Partial key terms recorded as residuals** in LESSON_ACCURACY_AUDIT.md "v3 Residuals": byte definition, unsupervised anomaly detection, GANs training process, persona glossary sense, hallucination's "misleading, nonsensical".
+- **T1 regression scenario is outside the lesson.** "Predict a number, like a price?" is general ML knowledge; the lesson names regression without defining it.
+
 ### v2 Recommendations (priority order)
 
 1. **T2, T1, T5 first** (the three below goal): T2 V3 capability scenarios and the two filler lines; T1 regression/clustering scenarios in place of the bridge's back half; T5 scenario calls in the final chorus. Each is 4-8 lines and targets the categories that hold the score down.
