@@ -2,7 +2,7 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-1.1 — Exploring AI (AI categories, machine learning, neural networks and AI applications)
-> Source: author-supplied lyrics, revised in the v2 study-accuracy pass against the critique reports in `analysis/prompt_protocol_vol1/`; the author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
+> Source: author-supplied lyrics, revised in the v2 study-accuracy pass and the v3 lesson-accuracy pass (checked against the official lesson text in `analysis/prompt_protocol_vol1/D685_lesson_extract.md`; findings in `LESSON_ACCURACY_AUDIT.md`). The author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`, the v2 lyrics in `originals/v2/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
@@ -25,49 +25,49 @@ Modern electronic rock, 112 BPM, 4/4, clear male baritone vocals, driving electr
 [Intro]
 [Instrument: Synth Pad In]
 [Vocal: Half-Spoken]
-Learn, predict, recognize
+Learn, predict and recognize
 Find the patterns, classify
 Solve a problem, make a choice
-Understand the human voice
+Understand the language we use
 
 [Verse 1]
 [Dynamic: mf]
 [Male lead, clear and restrained]
 Artificial intelligence
-Machines performing human tasks
+Tasks that need human intelligence
 Learning, solving, making choices
-Understanding what we ask
+Understanding language too
 
 Narrow AI, also called weak
-Does one specific task just right
+Built for specific tasks, can't adapt
 Strong or general AI — hypothetical
-Human-level, not yet in sight
+Human-level, any intellectual task
 
 [Pre-Chorus]
 [Dynamic: Crescendo]
-Artificial intelligence
-Machine learning underneath
-Deep learning uses neural networks
-Finding patterns buried deep
+Machine learning improves through experience
+No explicit programming
+An AI model is a program
+Predictions and decisions from input data
 
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
 Supervised — the labels show!
-Unsupervised — find patterns unknown!
+Unsupervised — unlabeled data!
 Reinforcement — rewards and penalties!
-Learning from actions and consequences!
+An agent acts in its environment!
 
 Neural networks, layer by layer
 Adjusting weights to recognize
 Generative AI creates new content
-From the patterns it internalized
+From the patterns in existing data
 
 [Post-Chorus]
 [Instrument: Electric Guitar Out]
 [Call] Emails tagged as spam or not?
 [Response] Supervised — the labels taught!
-[Call] Group the shoppers, no tags known?
+[Call] Group the shoppers, no labels known?
 [Response] Unsupervised — patterns shown!
 [Call] Robot learns by trial and error?
 [Response] Reinforcement — rewards make it better!
@@ -75,55 +75,55 @@ From the patterns it internalized
 [Verse 2]
 [Instrument: Electric Guitar In]
 [Dynamic: mf]
-Regression predicts numerical values
-Classification assigns a class
-Clustering groups similar data
-Finding patterns in the mass
+Algorithms are defined methods
+To train models, predict, and execute tasks
+Regression, classification
+Clustering and deep learning too
 
 Neurons take an input signal
-Activation guides the flow
-Training changes weighted connections
-Learning how the patterns go
+An activation function sends it on
+Training adjusts the weights between them
+Recognize patterns, make predictions
 
-Deep learning stacks many layers
+Deep learning: networks, large amounts of data
 Finds the features on its own
-Large language models learn from text
-Writing words from patterns known
+LLMs train on massive text
+Understand, generate human-like language
 
 [Chorus]
 [Instrument: Synth Lead In]
 [Vocal: Gang Vocal]
 Supervised — the labels show!
-Unsupervised — find patterns unknown!
+Unsupervised — unlabeled data!
 Reinforcement — rewards and penalties!
-Learning from actions and consequences!
+An agent acts in its environment!
 
 Neural networks, layer by layer
 Adjusting weights to recognize
 Generative AI creates new content
-From the patterns it internalized
+From the patterns in existing data
 
 [Post-Chorus]
 [Instrument: Electric Guitar Out]
-[Call] Emails tagged as spam or not?
-[Response] Supervised — the labels taught!
-[Call] Group the shoppers, no tags known?
-[Response] Unsupervised — patterns shown!
-[Call] Robot learns by trial and error?
-[Response] Reinforcement — rewards make it better!
+[Call] Predict a number, like a price?
+[Response] Regression!
+[Call] Assign each item a category?
+[Response] Classification!
+[Call] Group similar items together?
+[Response] Clustering!
 
 [Verse 3]
 [Vocal: Half-Spoken]
 [Feel: Half-Time]
 NLP understands human language
-Chatbots carry conversations
-Sentiment analysis reads the tone
-Summaries condense the information
+Chatbots, sentiment analysis
+Text summarization makes it concise
+Main ideas from a longer text
 
-Computer vision interprets images
-Robotics handles physical tasks
-Where's the object? Detection locates
-What's the picture? Classification states
+Computer vision: facial recognition
+Object detection, image classification
+Robotics designs and operates robots
+Manufacturing, healthcare, space exploration
 
 [Bridge]
 [Dynamic: mp]
@@ -134,35 +134,36 @@ What's the picture? Classification states
 [Response] Object detection!
 [Call] One label for the whole photo?
 [Response] Image classification!
-[Call] Arm assembles parts on the line?
+[Call] Robot paints the parts of a car?
 [Response] Robotics!
-[Call] Predictive modeling!
-[Response] Forecast what may come!
-[Call] Hypothesis testing!
-[Response] Does evidence support the claim?
-[Call] Data visualization!
-[Response] Show the patterns on display!
-[Call] Generative AI!
-[Response] Create new content from what it's learned!
+[Call] Forecast from historical data?
+[Response] Predictive modeling!
+[Call] Does sample data support the claim?
+[Response] Hypothesis testing!
+[Call] Show the data in charts and maps?
+[Response] Data visualization!
+All three are statistical analysis!
+[Call] Software that assists AI tasks?
+[Response] AI tools!
 
 [Final Chorus]
 [Transition: Stop-Time]
 [Dynamic: Fortissimo]
-Supervised — labeled information!
-Unsupervised — pattern exploration!
-Reinforcement — reward-based adaptation!
-Deep learning — neural computation!
+Supervised — labeled data!
+Unsupervised — unlabeled data!
+Reinforcement — rewards and penalties!
+Three types of machine learning!
 
-NLP — communicate!
-Computer vision — recognize!
-Robotics — act and operate!
-Generative AI — create!
-Statistical models — analyze!
+NLP — understand our language!
+Computer vision — interpret images!
+Robotics — build and operate!
+Statistical analysis — predict!
+AI tools — software that assists!
 
 [Outro]
 [Dynamic: Fade Out]
-Learn, predict, recognize
+Learn, predict and recognize
 Find the patterns, classify
 Artificial intelligence
-The artificial mind
+This is the artificial mind
 [End]

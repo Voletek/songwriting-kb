@@ -2,7 +2,7 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-4.1 — Introduction to the Anatomy of a Prompt (prompt anatomy, verbosity, tone, factual responses, summarization, extraction, classification, context and constraints)
-> Source: author-supplied lyrics, revised in the v2 study-accuracy pass against the critique reports in `analysis/prompt_protocol_vol1/`; the author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
+> Source: author-supplied lyrics, revised in the v2 study-accuracy pass and the v3 lesson-accuracy pass (checked against the official lesson text in `analysis/prompt_protocol_vol1/D685_lesson_extract.md`; findings in `LESSON_ACCURACY_AUDIT.md`). The author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`, the v2 lyrics in `originals/v2/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
@@ -32,34 +32,34 @@ Build the prompt the proper way!
 [Verse 1]
 [Dynamic: mf]
 [Vocal: Half-Spoken]
-Persona is the role assumed
+Persona: the role the AI assumes
 The identity the model takes
-An engineer, a teacher, an expert
-Shapes the manner of replies it makes
+A nurse, a tutor, a support rep
+Formal or informal, fit the audience
 
-Instructions are the heart of prompting
-Define the task and clarify intent
-Tell the model what to accomplish
-Be precise in what you meant
+Instructions are the heart of the prompt
+The user's intent, the core purpose
+Not "Tell me about cars" — be clear
+"Safety features of electric cars?"
 
 [Pre-Chorus]
 [Instrument: Snare In]
 [Dynamic: Crescendo]
-Input content is the context
-The raw material you provide
-Additional information sets the limits
-Constraints and background as a guide
+Input content is the data you give
+The raw material to process
+Additional information: background
+Parameters and constraints
 
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
 P — Persona — the model's role!
 I — Instructions — what to do!
-I — Input — content, the context you give!
-O — Output — format too!
+I — Input — the content to process!
+O — Output — format, structure too!
 
 A — Additional information!
-Constraints, boundaries, limitations!
+Background, context, and constraints!
 
 P! I! I! O! A!
 Five components lead the way!
@@ -69,29 +69,29 @@ Five components lead the way!
 [Vocal: Half-Spoken]
 Persona shapes communication
 Instructions define the destination
-Input content supplies the evidence
+Input content supplies the material
 Output format shapes presentation
 
 Additional information narrows scope
-Provides constraints and background clues
-Tell the model what surrounds the task
+Supplementary background and parameters
+Location, units, gluten-free
 What to consider and what to use
 
 Verbosity is the level of detail
-Tone is style and attitude
+Tone is the emotional quality
 Factual responses rely on evidence
-Accuracy must be pursued
+Accurate, objective, verified
 
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
 P — Persona — the model's role!
 I — Instructions — what to do!
-I — Input — content, the context you give!
-O — Output — format too!
+I — Input — the content to process!
+O — Output — format, structure too!
 
 A — Additional information!
-Constraints, boundaries, limitations!
+Background, context, and constraints!
 
 P! I! I! O! A!
 Five components lead the way!
@@ -103,18 +103,18 @@ Five components lead the way!
 [Call] Analyze these network event logs!
 [Response] That's instructions!
 [Call] Here are the logs from the last three days!
-[Response] That's input — the context!
+[Response] That's input content!
 [Call] Return a table of suspicious events!
-[Response] That's output!
+[Response] That's output format!
 [Call] Exclude passwords, protect private data,
 Only use the provided information!
 [Response] That's additional information!
 
 [Breakdown]
 [Vocal: Gang Vocal]
-[Call] Who performs the task?
+[Call] Whose role does the AI take?
 [Response] Persona!
-[Call] What is the task?
+[Call] What is the task to be done?
 [Response] Instructions!
 [Call] What data is provided?
 [Response] Input!
@@ -126,50 +126,55 @@ Only use the provided information!
 [Verse 4]
 [Instrument: Electric Guitar In]
 [Vocal: Half-Spoken]
-Text summarization — condense the meaning!
-Code summarization — explain the logic!
-Text extraction — retrieve specific details!
-Text classification — categorize topics!
+Text summarization — keep the main ideas!
+Code summarization — keep the logic!
+Text extraction — pull specific details!
+Text classification — predefined classes!
 
-Named entities — people, places, dates
-Part-of-speech — the nouns and verbs
-Sentiment — positive, negative, neutral
-Labels for the tone of words
+Named entity recognition — names, places, dates
+Part-of-speech tagging — nouns and verbs
+Both are tools for text extraction
+Classify the sentiment of a review
+Positive, negative, or neutral
+Route the ticket: billing or tech
 
 [Bridge]
 [Feel: Half-Time]
-Pre-warming: give the context first
-Then you ask the question
-Chain-of-thought for structured reasoning
-Complex problems broken into steps
+Context: the surrounding circumstances
+Preferences, previous interactions
+Pre-warming: give the background first
+Then ask the question you need
+Chain of thought: ask it to show its reasoning
+Constraints: character limits, response times
+Limits on resources, information, tasks
 
 [Final Chorus]
 [Dynamic: Fortissimo]
 P — Persona — define the role!
 I — Instructions — define the goal!
-I — Input — provide the context!
+I — Input — provide the content!
 O — Output — specify the format!
 
 A — Additional information!
-Constraints, boundaries, limitations!
+Background, context, and constraints!
 
-[Call] Shrink the report to a paragraph?
+[Call] Shrink the report to three bullet points?
 [Response] Summarize!
-[Call] Pull every date from the contract?
+[Call] Pull the author names from the papers?
 [Response] Extract!
-[Call] Sort the tickets by topic?
+[Call] Billing, technical, or product?
 [Response] Classify!
-[Call] Too long, too short?
+[Call] Answer's way too long or too short?
 [Response] Verbosity!
-[Call] Too stiff, too casual?
+[Call] Legal advice bot sounds too casual?
 [Response] Tone!
-[Call] Model doesn't know your data?
-[Response] Give it context!
-[Call] Stay under a hundred words?
+[Call] Bot forgot what you said before?
+[Response] Context!
+[Call] Under a hundred characters?
 [Response] Constraints!
 
 Verbosity — length! Tone — style!
-Context — what you give! Constraints — the limits!
+Context — the circumstances! Constraints — the limits!
 
 P! I! I! O! A!
 Five components lead the way!

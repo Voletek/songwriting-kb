@@ -2,7 +2,7 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-1.2 — Data and Core AI Capabilities (data structures, fine-tuning, core AI capabilities and industry applications)
-> Source: author-supplied lyrics, revised in the v2 study-accuracy pass against the critique reports in `analysis/prompt_protocol_vol1/`; the author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
+> Source: author-supplied lyrics, revised in the v2 study-accuracy pass and the v3 lesson-accuracy pass (checked against the official lesson text in `analysis/prompt_protocol_vol1/D685_lesson_extract.md`; findings in `LESSON_ACCURACY_AUDIT.md`). The author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`, the v2 lyrics in `originals/v2/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
@@ -19,7 +19,7 @@ Industrial synth-rock, 120 BPM, 4/4, rhythmic male baritone, mechanical percussi
 ## LYRICS:
 
 [Title: Data Is the Fuel]
-[Production Direction: cold four-on-the-floor grid throughout, verses lean with sequencer and kick, pre-chorus adds glitch percussion, chorus full and wide, post-chorus drops to kick and bass under the call-and-response, bridge goes half-time for the industry quiz, final chorus full, outro cuts to the chant]
+[Production Direction: cold four-on-the-floor grid throughout, verses lean with sequencer and kick, pre-chorus adds glitch percussion, chorus full and wide, post-chorus drops to kick and bass under the call-and-response, capability verse half-spoken over the grid, bridge goes half-time for the industry quiz, final chorus full, outro cuts to the chant]
 [Vocal Direction: half-spoken baritone mixed above the bass, every term clear, gang chant sings only the response lines]
 
 [Intro]
@@ -34,44 +34,40 @@ Data brings the model to life!
 [Dynamic: mf]
 [Vocal: Half-Spoken]
 Structured data, rows and columns
-Spreadsheets and databases
-Unstructured data, free-form content
-Emails, audio, photos, phrases
+In databases and spreadsheets
+Unstructured: text, images, audio
+Videos and social media posts
 
-A billion bytes, one gigabyte
-A trillion bytes, one terabyte
-Bigger isn't always better
-Clean and varied data trains it right
+Structured data's easy to process
+Unstructured needs specialized techniques
+About a billion bytes, a gigabyte
+About a trillion bytes, a terabyte
 
 [Pre-Chorus]
 [Dynamic: Crescendo]
-Find relationships, recognize
-Learn the features, classify
-From the pixels to the words
-From the data, meaning surges
+Large datasets raise accuracy
+Most of all in vision and language
+Models learn from raw data too
+Raw text and raw pixel values
 
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
 Data is the fuel!
 Patterns are the key!
-Training builds the model
-From the information it receives!
+The raw information that trains
+And helps the model predict and decide!
 
-Fine-tune the weights!
-Adapt and specialize!
-Without retraining from the start
-Improve the model, optimize!
+Fine-tune a pre-trained model!
+Adjust its weights and biases!
+Without retraining from scratch
+Improve it for a specific task!
 
 [Post-Chorus]
 [Dynamic: Drop]
-[Call] Sales in a table?
+[Call] Sales numbers in a table?
 [Response] Structured!
-[Call] Reviews and photos?
-[Response] Unstructured!
-[Call] Rows and columns?
-[Response] Structured!
-[Call] Emails, audio, video?
+[Call] Reviews, photos, social posts?
 [Response] Unstructured!
 
 [Verse 2]
@@ -80,69 +76,76 @@ Improve the model, optimize!
 Pre-trained models hold existing knowledge
 Fine-tuning adjusts their parameters
 Weights and biases are modified
-For a more specific application
+For a specific task or dataset
 
-Start with broad and extensive training
-Then use smaller, focused data
-Adapt the model to a new task
-Without starting from zero later
+Train first on a large dataset
+Then fine-tune on smaller, specific data
+Like medical diagnosis
+Or financial forecasting
 
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
 Data is the fuel!
 Patterns are the key!
-Training builds the model
-From the information it receives!
+The raw information that trains
+And helps the model predict and decide!
 
-Fine-tune the weights!
-Adapt and specialize!
-Without retraining from the start
-Improve the model, optimize!
+Fine-tune a pre-trained model!
+Adjust its weights and biases!
+Without retraining from scratch
+Improve it for a specific task!
 
 [Post-Chorus]
 [Dynamic: Drop]
-[Call] Train from scratch on mountains of text?
-[Response] Initial training!
+[Call] Learn from mountains of text first?
+[Response] Pre-training on a large dataset!
 [Call] Clinic's model learns its own charts?
-[Response] Fine-tuning — no fresh start!
+[Response] Fine-tuning — not from scratch!
 [Call] Card swiped twice in different countries?
 [Response] Real-time fraud detection!
+[Call] Cameras, mics, temperature sensors?
+[Response] Real-time sensor data!
 
 [Verse 3]
 [Vocal: Half-Spoken]
-Summarize a document
-Rewrite and change its style
-Recommend a product
-Analyze a thousand files
-
-Transcribe an audio recording
-Recognize an object on a screen
-Generate creative content
-Help developers debug routines
+Shrink the report — document summarization
+Same meaning, new style — language processing
+You bought this, try that — recommendation systems
+Schedule and prioritize — work automation
+Find the text in images — computer vision
+Transcribe the speakers — audio processing
+Trends in a thousand files — data analysis
+Autocomplete code — software development
+New art and stories — creative generation
+Agents that act in your apps — AI assistants
 
 [Bridge]
 [Feel: Half-Time]
 [Vocal: Gang Vocal]
-[Call] Machine about to fail?
-[Response] Manufacturing — predictive maintenance!
+[Call] Predict when the machine will fail?
+[Response] Manufacturing — less downtime!
 [Call] Scans to read and diagnose?
-[Response] Healthcare — diagnostic data!
-[Call] Fraud and credit scoring?
-[Response] Banking!
+[Response] Healthcare — diagnostic imaging!
+[Call] Approve a loan, score the credit?
+[Response] Finance and banking!
 [Call] What will shoppers buy next week?
-[Response] Retail — forecast demand!
-[Call] Lessons that fit each learner?
-[Response] Education — personalized learning!
-[Call] Fastest way to make deliveries?
-[Response] Transportation — optimize the routes!
+[Response] Retail — demand forecasting!
+[Call] Score the leads, target outreach?
+[Response] Sales and marketing!
+[Call] Drones that plant and harvest crops?
+[Response] Agriculture!
+[Call] Fastest routes for every fleet?
+[Response] Transportation and logistics!
+[Call] Strange log-ins, anomalous behavior?
+[Response] Cybersecurity!
 
 [Final Chorus]
 [Transition: Stop-Time]
 [Dynamic: Fortissimo]
-Rows and columns — structured!
+Rows and columns — that's structured!
 Text and photos — unstructured!
-Pre-train broad, then fine-tune narrow!
+Large dataset first, then fine-tune smaller!
 Real-time — flag it as it streams!
 
 Data is the fuel!

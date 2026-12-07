@@ -2,7 +2,7 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-3.1 — Making Prompts Effective (five principles, effective prompting for LLMs, search tools, databases and research)
-> Source: author-supplied lyrics, revised in the v2 study-accuracy pass against the critique reports in `analysis/prompt_protocol_vol1/`; the author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
+> Source: author-supplied lyrics, revised in the v2 study-accuracy pass and the v3 lesson-accuracy pass (checked against the official lesson text in `analysis/prompt_protocol_vol1/D685_lesson_extract.md`; findings in `LESSON_ACCURACY_AUDIT.md`; the five-principle definitions come from the course-video source, Taylor and Phoenix, because the lesson text gives only their names). The author's original lyrics are saved in `analysis/prompt_protocol_vol1/originals/`, the v2 lyrics in `originals/v2/`. Style prompt replaced at the user's request with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
 
 ---
 
@@ -19,7 +19,7 @@ Anthemic stadium rock, 118 BPM, 4/4, commanding male baritone, powerful electric
 ## LYRICS:
 
 [Title: The Five Principles]
-[Production Direction: stomp-clap groove from the start, verses drier with chugging guitar under the vocal, pre-chorus builds with toms, chorus at arena size with gang chants and claps, post-chorus drops to stomp and claps for the call-and-response, bridge half-time quiz, final chorus full, outro chant over drums]
+[Production Direction: stomp-clap groove from the start, verses drier with chugging guitar under the vocal, pre-chorus builds with toms, chorus at arena size with gang chants and claps, post-chorus drops to stomp and claps for the call-and-response, bridge half-time quiz, final chorus full with the scenario calls, outro chant over drums]
 [Vocal Direction: commanding baritone lead, crowd gang vocals shout each principle and every response line, each term fully pronounced]
 
 [Intro]
@@ -35,13 +35,13 @@ Divide labor!
 [Dynamic: mf]
 A prompt can guide a language model
 A prompt can search across the net
-A prompt can query structured data
-Or guide the research we collect
+A prompt can query a database
+Or steer the research, step by step
 
-Clear objectives, clear intentions
-Relevant context, useful constraints
-Reduce confusion and repetition
-Make the answer fit the frame
+Clear instructions, tone and style
+Streamlined communication
+Contextual understanding
+Ethical, inclusive interaction
 
 [Pre-Chorus]
 [Dynamic: Crescendo]
@@ -53,12 +53,12 @@ Don't leave the requirements to chance alone
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
-Give direction — style or persona, set the role!
-Specify format — list, table, JSON — control!
-Provide examples — show it done, demonstrate!
-Evaluate quality — test it and rate!
+Give direction — style or persona!
+Specify format — list, table, JSON!
+Provide examples — diverse, done right!
+Evaluate quality — rate and test!
 
-Divide labor — chain the steps, break it down!
+Divide labor — chain the steps!
 Five principles, remember them now!
 
 Direction! Format! Examples!
@@ -66,39 +66,39 @@ Quality! Divide labor!
 
 [Post-Chorus]
 [Instrument: Electric Guitar Out]
-[Call] Wrong tone, wrong voice?
+[Call] Answer sounds too stiff and plain?
 [Response] Give direction!
 [Call] Needs a table, got a paragraph?
 [Response] Specify format!
-[Call] Keeps guessing what you mean?
+[Call] Keeps on guessing what you mean?
 [Response] Provide examples!
-[Call] Which draft is best? Test and score!
+[Call] Two prompts — which one performs better?
 [Response] Evaluate quality!
-[Call] Too big for one prompt?
+[Call] Task too big for just one prompt?
 [Response] Divide labor!
 
 [Verse 2]
 [Instrument: Electric Guitar In]
 [Dynamic: mf]
-When prompting large language models
-Give clear instructions, style and tone
-Include the necessary context
-Make the intended content known
+Search tools need words that match your intent
+Not "best restaurants" — too wide
+"Top-rated Italian, downtown Chicago"
+Narrows results, improves precision
 
-Search tools need relevant keywords
-Clarity and precision guide
-Narrow down the search criteria
-Keep irrelevant results outside
+Clarity and precision
+Relevance, accuracy
+Efficiency, personalization
+Five qualities a search prompt needs
 
 [Chorus]
 [Dynamic: Full]
 [Vocal: Gang Vocal]
-Give direction — style or persona, set the role!
-Specify format — list, table, JSON — control!
-Provide examples — show it done, demonstrate!
-Evaluate quality — test it and rate!
+Give direction — style or persona!
+Specify format — list, table, JSON!
+Provide examples — diverse, done right!
+Evaluate quality — rate and test!
 
-Divide labor — chain the steps, break it down!
+Divide labor — chain the steps!
 Five principles, remember them now!
 
 LLM — tone! Search — keywords!
@@ -106,51 +106,58 @@ Database — schema! Research — method!
 
 [Verse 3]
 [Dynamic: mf]
-Databases need a defined schema
-Fields and tables, SQL syntax too
-Specify the retrieval criteria
-Tell the system what to do
+Databases: schema and query syntax
+SQL for relational databases
+A bridge to faster data retrieval
+Precise criteria, like a price range
+Validation checks, error handling
+Keep it accurate and consistent
 
-Research starts with clear objectives
-Choose the methods, then define
-Inclusion and exclusion rules
-Reproduce results every time
+Research: objectives and methods first
+Guide the data you collect
+Standard instructions, reproducible
+Inclusion, exclusion criteria
+Cut the bias and subjectivity
 
 [Bridge]
 [Feel: Half-Time]
 [Vocal: Gang Vocal]
 [Call] Draft a friendly email to a client?
 [Response] LLM — instructions, tone and context!
-[Call] Find the latest articles on a topic?
-[Response] Search tools — keywords and relevance!
-[Call] Pull every order over fifty dollars?
-[Response] Databases — schema, syntax, criteria!
+[Call] Top-rated sushi near me?
+[Response] Search tools — precise and relevant!
+[Call] Customers who ordered last month?
+[Response] Databases — schema and query syntax!
 [Call] Same instructions across every study?
-[Response] Research — objectives and methodology!
+[Response] Research — consistency, reproducibility!
 
 [Final Chorus]
 [Transition: Stop-Time]
 [Dynamic: Fortissimo]
-Give direction — style or persona, set the role!
-Specify format — list, table, JSON — control!
-Provide examples — show it done, demonstrate!
-Evaluate quality — test it and rate!
-
-Divide labor — chain the steps, break it down!
+Give direction — style or persona!
+Specify format — list, table, JSON!
+Provide examples — diverse, done right!
+Evaluate quality — rate and test!
+Divide labor — chain the steps!
 Five principles, remember them now!
 
-Give direction!
-Specify format!
-Provide examples!
-Evaluate quality!
-Divide labor!
+[Call] Answer sounds too stiff and plain?
+[Response] Give direction!
+[Call] Needs a table, got a paragraph?
+[Response] Specify format!
+[Call] Keeps on guessing what you mean?
+[Response] Provide examples!
+[Call] Two prompts — which one performs better?
+[Response] Evaluate quality!
+[Call] Task too big for just one prompt?
+[Response] Divide labor!
 
 [Outro]
 [Vocal: Gang Vocal]
 Principles guide how you prompt!
 Components build what you send!
 Five principles!
-Four environments!
+Four places where prompts are used!
 One objective!
 Effective prompts!
 [End]
