@@ -1,6 +1,6 @@
-# Lesson Accuracy Audit — The Prompt Protocol: Volume I (v2 lyrics)
+# Lesson Accuracy Audit — The Prompt Protocol: Volume I (v2 lyrics, with v3 re-audit)
 
-**Audited:** the v2 lyrics in `songs/prompt_protocol_vol1/01..06` (every sung line, intro to outro).
+**Audited:** the v2 lyrics in `songs/prompt_protocol_vol1/01..06` (every sung line, intro to outro). The v3 lyrics (commit 2ca6875) are re-audited in [v3 Re-Audit](#v3-re-audit-step-c) at the end of this file, with a v3 coverage table that replaces the v2 one for current status.
 **Against:** [D685_lesson_extract.md](D685_lesson_extract.md), the faithful extract of the six official WGU D685 lesson pages (L-1.1, L-1.2, L-1.3, L-2.1, L-3.1, L-4.1). It overrides the Quizlet-style secondary sources used in v1 and v2. The five-principle definitions are the one exception: the lesson text gives only the video titles, so those definitions come from the Taylor/Phoenix (Brightpool) course source quoted in the extract.
 
 **Finding types:** WRONG (contradicts the lesson or a lesson example) · MISLEADING (true-ish but invites a wrong exam answer) · NON-LESSON (term or claim the lesson does not use) · OMITS (drops a lesson-tested distinction or key-term element) · FILLER (no lesson content; flagged in the v2 Remaining Issues).
@@ -133,7 +133,7 @@ Non-accuracy v2 Remaining Issue carried to Step B: the final chorus repeats the 
 
 ---
 
-## Coverage Table (v2 lyrics vs lesson key terms and lists)
+## Coverage Table (v2 lyrics vs lesson key terms and lists; historical, see v3 table below)
 
 COVERED = the lesson content is sung in lesson-consistent form (lyric quoted). PARTIAL = named or gestured at, with a tested element missing or mis-stated (finding ID given). MISSING = not sung. Five-principle definitions are graded against the Taylor/Phoenix source.
 
@@ -288,7 +288,7 @@ Out-of-scope by design (no lyric needed): L-1.1 "The Impact of AI" section and t
 
 v3 residual check: Step B/C re-runs this audit on the v3 lyrics and lists any residual items in its own section here.
 
-## v3 Residuals (recorded in Step B; Step C re-audit confirms)
+## v3 Residuals (recorded in Step B; confirmed by the Step C re-audit below)
 
 These items are not lesson contradictions. Step C carries them into the v3 coverage table and critiques.
 
@@ -304,3 +304,224 @@ These items are not lesson contradictions. Step C carries them into the v3 cover
 | T4 interface forms (text, GUI, API, voice) | PARTIAL, no scenario | v2 Remaining Issue 7, still open; recorded in ALBUM_SUMMARY.md. |
 | Education (advancements list), T3-14 internet-data reliability | MISSING | Not sung; low exam weight. |
 | Database roles (four) | COVERED in v3 | T5 V3: "Prompts are communication bridges / Faster, more efficient retrieval / ... Keep it accurate and consistent / Help users understand and engage". |
+
+---
+
+## v3 Re-Audit (Step C)
+
+**Audited:** the v3 lyrics in `songs/prompt_protocol_vol1/01..06` at commit 2ca6875, every sung line intro to outro (call and response text included), against [D685_lesson_extract.md](D685_lesson_extract.md) and its CORRECTIONS section. Same finding types and severities as above. Five-principle definitions are graded against the Taylor/Phoenix course-video source quoted in the extract.
+
+**Result: zero lesson contradictions in the v3 lyrics.** No v3 line is WRONG or contradicts a lesson example. Each correction in the extract is honoured: input content is not called context (T6); the T3 sort follows the lesson headings, and hallucination and drift are tied to training-data limits without a single category; no semi-structured data (T2); only false positive and true negative, using the lesson's return-policy and digital-gift-card examples (T4); pre-warming is defined as giving background first (T6).
+
+### v2 findings: status in v3
+
+| Track | Findings | FIXED | Carried as residual | Carried IDs |
+|---|---|---|---|---|
+| T1 | 18 | 17 | 1 | T1-08 (regression scenario outside the lesson; flag) |
+| T2 | 13 | 12 | 1 | T2-03 (byte definition) |
+| T3 | 14 | 13 | 1 | T3-14 (internet-data reliability; optional) |
+| T4 | 13 | 13 | 0 | |
+| T5 | 11 | 11 | 0 | |
+| T6 | 18 | 17 | 1 | T6-10 (persona glossary sense) |
+| **Album** | **87** | **83** | **4** | All 16 HIGH findings FIXED |
+
+### v3 residual items
+
+None is a contradiction. Each is LOW severity: a non-lesson example or remedy that agrees with the lesson, a key-term element not sung, or an optional item.
+
+| Track | Lyric (v3) | Type | Lesson evidence | Disposition |
+|---|---|---|---|---|
+| T1 | "Predict a number, like a price? / Regression!" | NON-LESSON (flag) | Lesson names regression only as a technique: "techniques such as regression, classification, clustering, and deep learning" | Keep, flagged. True general ML knowledge; no lesson definition to contradict. |
+| T1 | "Emails tagged as spam or not?"; "Group the shoppers, no labels known?"; "Robot learns by trial and error?" | NON-LESSON example | Lesson examples: "images with identified objects or text with labeled entities"; "grouping similar items together"; "interacting with an environment and receiving rewards or penalties" | Keep. Each example agrees with the lesson definition it illustrates. |
+| T1 | "Robotics designs and operates robots" | OMITS (LOW) | robotics: "designing, constructing, and operating robots" | Keep; final chorus "Robotics — build and operate!" carries "constructing". |
+| T2 | "About a billion bytes, a gigabyte" (no byte definition) | OMITS (LOW) | byte: "a unit of digital information" | Out of scope (low exam weight); optional line in the T2 v3 critique. |
+| T2 | "[Response] Retail — demand forecasting!" | OMITS (LOW) | Table 1.1 row "E-commerce and retail" | Keep; optional wording in the T2 v3 critique. |
+| T3 | "AI drift — monitor it over time!" | NON-LESSON remedy | AI drift: "performance … deteriorates over time as the underlying data distribution changes" | Keep. The remedy follows from the definition; the lesson states no drift remedy. |
+| T3 | "Hallucination — false or made-up output!" | OMITS (LOW) | hallucination: "an incorrect, misleading, nonsensical, or entirely fabricated output" | Keep; "misleading, nonsensical" not sung. |
+| T3 | "GANs create a brand-new image?" | OMITS (LOW) | GANs: "a type of deep learning model that uses an adversarial training process to create new data" | Out of scope on purpose: "adversarial training" is also the lesson's adversarial-attack defense (sung in T3 V3); adding the GAN process to the same song invites a wrong answer on the defense question. |
+| T4 | "Test the answer, evaluate / Refine the prompt and iterate!" | MISLEADING (LOW) | Steps 7 "Test the Prompt", 9 "Evaluate the Response", 10 "Iterate if Necessary" | Keep; V2 and the final chorus give the exact lesson order. Optional rewording in the T4 v3 critique. |
+| T4 | "A quick FAQ answer? / Chat model!"; "Multi-step analysis? / Reasoning model!" | NON-LESSON example | "choosing a model and reasoning level trades SPEED AND COST against DEPTH" | Keep; agrees with the trade-off. |
+| T5 | "SQL for relational databases" | OMITS (LOW) | SQL: "managing and manipulating relational databases … data retrieval, insertion, updating, and deletion" | Optional line in the T5 v3 critique. |
+| T5 | Pre-chorus "Don't just ask and hope it's right …" | FILLER (LOW) | No lesson content | Optional replacement with the lesson's Phoenix example (T5 v3 critique). |
+| T6 | "Persona: the role the AI assumes" (glossary sense not sung) | OMITS (LOW) | Glossary: "a fictional character or user profile created to represent a specific demographic" | Out of scope on purpose: the lesson body and the anatomy section use the AI's-role sense; singing both teaches two personas. |
+| T6 | "Verbosity — length!" | OMITS (LOW) | verbosity: "the amount of detail or brevity" | Keep; V2 sings "Verbosity is the level of detail". |
+
+Also not sung, low exam weight: unsupervised anomaly detection (T1), the advancements list beyond cybersecurity (education, scientific research, environmental science; T2), internet-data reliability (T3-14), the lesson's LLM example "latest COVID-19 statistics … in Phoenix, Arizona" (T5).
+
+---
+
+## Coverage Table (v3 lyrics)
+
+COVERED = sung in lesson-consistent form (v3 lyric quoted). PARTIAL = sung with a key-term element missing; the reason it is left out is given. No item is MISSING or WRONG in v3. Coverage % = (COVERED + ½ PARTIAL) / items, the same formula as the v2 table.
+
+### L-1.1 (Track 1)
+
+| Item | Status | v3 lyric / reason |
+|---|---|---|
+| AI (key term) and four characteristics | COVERED | "Tasks that need human intelligence / Learning, solving, making choices / Understanding language too" |
+| Narrow AI / weak AI | COVERED | "Narrow AI, also called weak / Built for specific tasks, can't adapt" |
+| General AI / strong AI | COVERED | "Strong or general AI — hypothetical / Human-level, any intellectual task" |
+| Algorithms (key term; regression, classification, clustering, deep learning) | COVERED | "Algorithms are defined methods / To train models, predict, and execute tasks / Regression, classification / Clustering and deep learning too" |
+| Machine learning (key term) | COVERED | "Machine learning improves through experience / No explicit programming" |
+| AI model (key term) | COVERED | "An AI model is a program / Predictions and decisions from input data" |
+| Three ML types | COVERED | "Supervised — labeled data! / Unsupervised — unlabeled data! / Reinforcement — rewards and penalties! / Three types of machine learning!" |
+| Supervised learning | COVERED | "Supervised — the labels show!"; "Emails tagged as spam or not?" |
+| Unsupervised learning | PARTIAL | "Unsupervised — unlabeled data!"; "Group similar items, no labels? / Clustering — unsupervised!". Anomaly detection not sung (low exam weight; one optional call in the T1 v3 critique). |
+| Reinforcement learning | COVERED | "Reinforcement — rewards and penalties! / An agent acts in its environment!" |
+| Neural networks | COVERED | "Neurons take an input signal / An activation function sends it on / Training adjusts the weights between them" |
+| Deep learning | COVERED | "Deep learning: networks, large amounts of data / Finds the features on its own" |
+| Generative AI | COVERED | "Generative AI creates new content / From the patterns in existing data" |
+| LLMs | COVERED | "LLMs train on massive text / Understand, generate human-like language" |
+| NLP → chatbots, sentiment analysis, text summarization | COVERED | "NLP understands human language / Chatbots, sentiment analysis / Text summarization makes it concise / Main ideas from a longer text" |
+| Computer vision → facial recognition, object detection, image classification | COVERED | "Computer vision: facial recognition / Object detection, image classification"; "Find each car and draw the box?"; "One label for the whole photo?" |
+| Robotics → manufacturing, healthcare, space exploration | COVERED | "Robotics designs and operates robots / Manufacturing, healthcare, space exploration"; "Robot paints the parts of a car?" |
+| Statistical analysis → predictive modeling, hypothesis testing, data visualization | COVERED | "Forecast from historical data? / Predictive modeling!"; "Does sample data support the claim? / Hypothesis testing!"; "Show the data in charts and maps? / Data visualization! / All three are statistical analysis!" |
+| AI tools (key term) | COVERED | "Software that assists AI tasks? / AI tools!" |
+| NLP, chatbots, computer vision, robotics, statistical analysis (key-term definitions) | PARTIAL | "NLP — understand our language! / Computer vision — interpret images! / Robotics — build and operate! / Statistical analysis — predict!". The chatbot definition ("engage in natural conversations …") and statistical analysis's "collecting, organizing, examining, and interpreting" are not sung; the group names and scenarios carry the tested distinction. |
+
+### L-1.2 (Track 2)
+
+| Item | Status | v3 lyric / reason |
+|---|---|---|
+| Data (key term) | COVERED | "The raw information that trains / And helps the model predict and decide!" |
+| Structured data | COVERED | "Structured data, rows and columns / In databases and spreadsheets"; "Sales numbers in a table? / Structured!" |
+| Unstructured data | COVERED | "Unstructured: text, images, audio / Videos and social media posts"; "Unstructured needs specialized techniques" |
+| No semi-structured data | COVERED (absent, correct) | no line mentions it |
+| Byte, GB, TB | PARTIAL | "About a billion bytes, a gigabyte / About a trillion bytes, a terabyte". Byte definition not sung (low exam weight). |
+| Large datasets needed for accuracy | COVERED | "Large datasets raise accuracy / Most of all in vision and language" |
+| Real-time processing, fraud detection, sensor data | COVERED | "Card swiped twice in different countries? / Real-time fraud detection!"; "Cameras, mics, temperature sensors? / Real-time sensor data!" |
+| Fine-tuning (key term) | COVERED | "Fine-tune a pre-trained model! / Adjust its weights and biases! / Without retraining from scratch"; "Train first on a large dataset / Then fine-tune on smaller, specific data" |
+| Core capabilities (10) | COVERED | V3: "Shrink the report — document summarization … Agents that act in your apps — AI assistants" (all ten) |
+| Table 1.1 industries (7) | COVERED | Bridge: manufacturing, healthcare, finance and banking, retail, sales and marketing, agriculture, transportation and logistics |
+| Advancements list | PARTIAL | "Strange log-ins, anomalous behavior? / Cybersecurity!". Education, scientific research and environmental science not sung (no key term; low exam weight). |
+
+(The v2 "Industries (Table 1.1 + advancements)" row is split into two rows here; the v2 figure stays 55% under either split.)
+
+### L-1.3 (Track 3)
+
+| Item | Status | v3 lyric / reason |
+|---|---|---|
+| Three categories (exact names) | COVERED | "Fundamental limitations / Practical limitations and challenges / Societal concerns and implications" |
+| Fundamental 1: Lack of True Intelligence | COVERED | "No true intelligence, no self-awareness / Known unknowns, yes — unknown unknowns, no / Lacks the common sense for context" |
+| Fundamental 2: Limited by Training Data | COVERED | "Can't generalize past its training data / Hallucination and drift can follow" |
+| Fundamental 3: Lack of Emotional Capacity | COVERED | "Reads emotion, never feels it"; "No feelings, no new hypotheses? / Fundamental!" |
+| Fundamental 4: Open-Ended Problems | COVERED | "Struggles with open-ended problems" |
+| Practical 1: Perpetuating Biases | COVERED | "Biased data from the past / Is perpetuated and amplified"; "Turns down one group more than others? / Bias!" |
+| Practical 2: Language Nuances | COVERED | "Sarcasm, humor, figurative language / Taken too literally" |
+| Practical 3: Ethical and Moral Reasoning | COVERED | "Lacks ethical and moral reasoning" |
+| Practical 4: Predicting Human Behavior | COVERED | "Predicting human behavior / Emotions, cognition — hard to model" |
+| Societal 1: Data Privacy | COVERED | "Data privacy, security concerns"; "Stickers on a road sign? Privacy? / Societal!" |
+| Societal 2: Security (attacks, defenses, data protection, consent) | COVERED | "Encrypt it, anonymize it / Access controls and informed consent / Against attacks: adversarial training / And input sanitization"; "Stickers fool a car's sign reader?" |
+| Societal 3: Ethical Concerns | COVERED | "GANs create a brand-new image? / Authorship, intellectual property!"; "Engagement optimization!" |
+| Societal 4: Decision-making and critical thinking | COVERED | "Decision reliance! … Filter bubbles! … Echo chambers! …"; "Digital literacy and diverse teams" |
+| Societal 5: Human oversight and ethical guidelines | COVERED | "Human oversight and ethical guidelines"; "Loan denied and no one checks? / Human oversight!" |
+| Hallucination (key term) | PARTIAL | "Hallucination — false or made-up output!"; "Cites a case that never was?". "Misleading, nonsensical" not sung (line budget; incorrect and fabricated are the tested core). |
+| AI drift (key term) | COVERED | "AI drift — data shifts, performance degrades!"; "Worked last year, now it's slipping?" |
+| Adversarial attack (key term) | COVERED | "Adversarial — crafted input tricks!"; "Stickers fool a car's sign reader?" |
+| GANs (key term) | PARTIAL | "GANs create a brand-new image?". The "adversarial training process" is left out on purpose (collides with the adversarial-training defense). |
+| Complement, not replace | COVERED | "AI should complement, not replace / The judgment of the human mind!" |
+
+### L-2.1 (Track 4)
+
+| Item | Status | v3 lyric / reason |
+|---|---|---|
+| Backpropagation | COVERED | "Backpropagation adjusts parameters / Based on errors in predictions" |
+| Prompt (key term) | COVERED | "A prompt: a query, command or input" |
+| Interface (key term) | COVERED | "An interface is how we interact" |
+| Interfaces: four forms | COVERED | "Text, graphical, voice or API" (no scenario; see T4 v3 critique) |
+| Interfaces: four reasons | COVERED | "Input control and user experience / Output interpretation too / Feedback loops allow corrections / Improving models over time" |
+| Chat vs reasoning models | COVERED | "Chat is faster and it costs less / Reasoning trades speed and cost for depth" |
+| Ten-step specific-prompt guide (order) | COVERED | V2 "Identify the topic first … Iterate if necessary / Ten steps to a specific prompt"; final chorus "Identify! Clarify! / Formulate and specify! / Consider scope! Refine the language! / Test the prompt, and then submit! / Evaluate! Iterate!" |
+| Specificity (key term) | COVERED | "Tailored to your needs, preferences / And current context — that's specificity!" |
+| Temperature | COVERED | "Low temperature — predictable! / High temperature — creative!"; "Temperature sets randomness" |
+| Three output parameters | COVERED | "Three output parameters? / Temperature, false positive, true negative!" |
+| False positive (definition + lesson example) | COVERED | "Seems relevant, but it's wrong!"; "She asks to return her blender / Bot cites the rules for a phone she never bought?" |
+| True negative (definition + lesson example) | COVERED | "Correctly spots what doesn't qualify!"; "She asks to return a digital gift card / Bot says the policy doesn't apply?" |
+| Only FP and TN | COVERED (absent, correct) | no false negative or true positive line |
+
+### L-3.1 (Track 5)
+
+| Item | Status | v3 lyric / reason |
+|---|---|---|
+| Four prompting contexts | COVERED | "A prompt can guide a language model / A prompt can search across the net / A prompt can query a database / Or steer the research"; "Four places where prompts are used!" |
+| LLM prompting (instructions, tone/style, benefits) | COVERED | "Clear instructions, tone and style / Streamlined communication / Contextual understanding / Ethical, inclusive interaction" |
+| Search tools: five qualities | COVERED | "Clarity and precision / Relevance, accuracy / Efficiency, personalization / Five qualities a search prompt needs" |
+| Database prompts: schema, query syntax, criteria | COVERED | "Databases: schema and query syntax"; "Precise criteria, like a price range"; "Customers who ordered last month?" |
+| Database roles (4) | COVERED | "Prompts are communication bridges / Faster, more efficient retrieval / … Validation checks, error handling / Keep it accurate and consistent / Help users understand and engage" |
+| SQL (key term) | PARTIAL | "SQL for relational databases". Retrieval/insertion/updating/deletion not sung (one optional line in the T5 v3 critique). |
+| Research roles | COVERED | "Research: objectives and methods first / Guide the data you collect / Standard instructions, reproducible / Inclusion, exclusion criteria / Cut the bias and subjectivity" |
+| Five principles (names) | COVERED | "Give direction! / Specify format! / Provide examples! / Evaluate quality! / Divide labor!" |
+| Give Direction (source) | COVERED | "Give direction — style or persona!"; "Answer sounds too stiff and plain?" |
+| Specify Format (source) | COVERED | "Specify format — list, table, JSON!"; "Needs a table, got a paragraph?" |
+| Provide Examples (source) | COVERED | "Provide examples — diverse, done right!"; "Keeps on guessing what you mean?" |
+| Evaluate Quality (source) | COVERED | "Evaluate quality — rate and test!"; "Two prompts — which one performs better?" |
+| Divide Labor (source) | COVERED | "Divide labor — chain the steps!"; "Task too big for just one prompt?" |
+
+### L-4.1 (Track 6)
+
+| Item | Status | v3 lyric / reason |
+|---|---|---|
+| Five prompt parts (names, order) | COVERED | "P — Persona — the model's role! / I — Instructions — what to do! / I — Input — the content to process! / O — Output — format, structure too! / A — Additional information!" |
+| Persona | PARTIAL | "Persona: the role the AI assumes / The identity the model takes / A nurse, a tutor, a support rep". Glossary sense left out on purpose (two definitions would teach two personas; the anatomy items use the AI's-role sense). |
+| Instructions | COVERED | "Instructions are the heart of the prompt / The user's intent, the core purpose / Not 'Tell me about cars' — be clear" |
+| Input content | COVERED | "Input content is the data you give / The raw material to process"; "Here are the logs from the last three days! / That's input content!" |
+| Output format | COVERED | "O — Output — format, structure too!"; "Output format shapes presentation"; "Return a table of suspicious events!" |
+| Additional information | COVERED | "Additional information: background / Parameters and constraints"; "Supplementary background and parameters / Location, units, gluten-free"; "Background, context, and constraints!" |
+| Verbosity | COVERED | "Verbosity is the level of detail"; "Answer's way too long or too short? / Verbosity!" |
+| Tone | COVERED | "Tone is the emotional quality"; "Legal advice bot sounds too casual? / Tone!" |
+| Factual responses | COVERED | "Factual responses rely on evidence / Accurate, objective, verified" |
+| Text summarization / code summarization | COVERED | "Text summarization — keep the main ideas! / Code summarization — keep the logic!"; "Shrink the report to three bullet points? / Summarize!" |
+| Text extraction | COVERED | "Text extraction — pull specific details!"; "Pull the author names from the papers? / Extract!" |
+| Text classification | COVERED | "Text classification — predefined classes!"; "Classify the sentiment of a review / Positive, negative, or neutral / Route the ticket: billing or tech"; "Billing, technical, or product? / Classify!" |
+| NER / POS (role in extraction) | COVERED | "Named entity recognition — names, places, dates / Part-of-speech tagging — nouns and verbs / Both are tools for text extraction" |
+| Context (key term) | COVERED | "Context: the surrounding circumstances / Preferences, previous interactions / And situational factors"; "Bot forgot what you said before? / Context!" |
+| Pre-warming | COVERED | "Pre-warming: give the background first / Then ask the question you need" |
+| Chain of Thought | COVERED | "Chain of thought: ask it to show its reasoning" |
+| Constraints (five types) | COVERED | "Constraints: character limits, response times / Limits on resources, information, tasks"; "Under a hundred characters? / Constraints!" |
+
+### Coverage roll-up (v3)
+
+| Track | Items | COVERED | PARTIAL | MISSING | WRONG | Coverage % v3 | Coverage % v2 |
+|---|---|---|---|---|---|---|---|
+| T1 | 20 | 18 | 2 | 0 | 0 | 95% | 55% |
+| T2 | 11 | 9 | 2 | 0 | 0 | 91% | 55% |
+| T3 | 19 | 17 | 2 | 0 | 0 | 95% | 74% |
+| T4 | 13 | 13 | 0 | 0 | 0 | 100% | 58% |
+| T5 | 13 | 12 | 1 | 0 | 0 | 96% | 62% |
+| T6 | 17 | 16 | 1 | 0 | 0 | 97% | 65% |
+| **Album** | **93** | **85** | **8** | **0** | **0** | **96%** | **62%** |
+
+### Lesson lists named in the task brief
+
+| Lesson list | v3 status | Where |
+|---|---|---|
+| AI application groups and sub-applications (NLP, computer vision, robotics, statistical analysis, AI tools) | COVERED | T1 V3, bridge, final chorus |
+| Three limitation categories with sub-items (lesson headings) | COVERED | T3 pre-chorus, V1-V3, bridge, final-chorus sort |
+| Interfaces: four reasons and four forms | COVERED | T4 V1, pre-chorus |
+| Ten-step specific-prompt guide | COVERED | T4 V2, final chorus |
+| FP/TN lesson examples | COVERED | T4 V3 |
+| Four prompting contexts | COVERED | T5 V1, bridge, outro |
+| Search tools' five qualities | COVERED | T5 V2 |
+| Database and research roles | COVERED | T5 V3, bridge |
+| Five prompt parts | COVERED | T6 throughout |
+| Verbosity / tone / factual responses | COVERED | T6 V2, final chorus |
+| Summarization / extraction / classification | COVERED | T6 V4, final chorus |
+| NER / POS | COVERED | T6 V4 |
+| Context | COVERED | T6 bridge, final chorus |
+| Constraints | COVERED | T6 bridge, final chorus |
+
+Every list in the brief is COVERED. The eight PARTIAL rows are key terms with an element left out; each row gives the reason.
+
+### Out of scope (no lyric needed), with reasons
+
+| Item | Reason |
+|---|---|
+| L-1.1 "The Impact of AI" section; "AI evolves fast" note | No tested definition or list in the extract. |
+| L-1.2 pattern-recognition and problem-solving examples (environmental conservation, finance advice chatbots); advancements beyond cybersecurity | No key term; Table 1.1 industries and the ten capabilities carry the tested content. |
+| L-1.3 internet-data reliability (T3-14); hallucination "misleading, nonsensical" | Line budget; the tested core (fabricated output, training-data limits) is sung. |
+| L-1.3 GAN "adversarial training process" | Deliberately omitted to avoid confusion with the adversarial-training defense against adversarial attacks. |
+| L-2.1 generative-AI product list (chatbots, virtual assistants, translation, content creation) | Already sung in T1 (chatbots, generative AI). |
+| L-3.1 structured-outputs and constraints videos | Covered by Specify Format ("list, table, JSON") and T6 constraints. |
+| L-3.1 five-principle definitions from lesson text | The lesson text has none; graded against the Taylor/Phoenix course-video source. |
+| L-4.1 persona glossary sense | Deliberately omitted; the lesson body and anatomy items use the AI's-role sense. |
+| Byte definition, SQL operations, chatbot and statistical-analysis glossary wording, unsupervised anomaly detection | Low exam weight; optional lines are offered in the v3 critiques. |

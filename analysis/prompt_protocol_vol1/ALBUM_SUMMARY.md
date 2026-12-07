@@ -3,9 +3,9 @@
 **Date:** December 2026
 **Scope:** Six-track educational study album for WGU D685 (Practical Applications of Prompt). Critique run with `core/methodology/critique.md` (Layers 1, 2, 2.5, 3 plus calibration), report format `references/CRITIQUE_REPORT_TEMPLATE.md`, Suno V6 conventions from `references/V6_TAG_DISCOVERY.md` and `references/V6_TAG_REFERENCE.md`. Each report adds an Educational Accuracy lens and an Exam Readiness section.
 **Context rule:** every track is scored as a study and memorization tool in its album slot, not as a radio single.
-**Source limitation:** the WGU lesson files (L-1.1.txt etc.) are unavailable. Accuracy is checked against general, well-established AI/ML knowledge; exam alignment uses public secondary study material (the Phoenix & Taylor course text for the five principles, public study notes for the limitation categories and prompt anatomy). It is secondary-source alignment, not official. No exam-dump sites were used.
+**Source:** v3 lesson accuracy and Exam Readiness are verified against the official WGU D685 lesson text (L-1.1, L-1.2, L-1.3, L-2.1, L-3.1, L-4.1), via the faithful extract [D685_lesson_extract.md](D685_lesson_extract.md). The five-principle definitions are still from the course-video source (Taylor and Phoenix), because the lesson text gives only their names. The v1 and v2 reports used secondary sources (general AI/ML knowledge, the Phoenix & Taylor course text, public study notes); where those differ from the lesson text, the lesson text wins (see the extract's CORRECTIONS section). No exam-dump sites were used.
 **Not run (v1):** `tools/validate-song.py` (enforces v5.5 rules and false-fails V6 material). The v2 revision commit ran it once; it reported `[end]` missing on all six (its regex is lowercase-only; the files use canonical V6 `[End]`), a >4,500-char WARN on Track 3 (under the 5,000 limit) and an artist WARN on Track 5 from the "Why changed" note wording (see the revision commit message).
-**Revision status:** v2. The lyrics were revised at the user's request against the v1 reports (commit ed93007); the author's original lyrics are in [originals/](originals/). This summary keeps the v1 record below and adds the v2 re-critique first.
+**Revision status:** v3. v2 lyrics (commit ed93007) were revised against the v1 reports; v3 lyrics (commits 0051c34, 2ca6875) were revised against the lesson accuracy audit. The author's original lyrics are in [originals/](originals/), the v2 lyrics in [originals/v2/](originals/v2/). This summary puts the v3 re-critique first, then keeps the v2 and v1 records.
 
 Per-track reports (v1):
 [01](01_The_Artificial_Mind_critique.md) ·
@@ -23,11 +23,106 @@ Per-track re-critiques (v2):
 [05](05_The_Five_Principles_critique_v2.md) ·
 [06](06_PIIOA_critique_v2.md)
 
+Per-track re-critiques (v3):
+[01](01_The_Artificial_Mind_critique_v3.md) ·
+[02](02_Data_Is_the_Fuel_critique_v3.md) ·
+[03](03_The_Machine_Can_Be_Wrong_critique_v3.md) ·
+[04](04_Control_the_Output_critique_v3.md) ·
+[05](05_The_Five_Principles_critique_v3.md) ·
+[06](06_PIIOA_critique_v3.md)
+
+Lesson audit: [LESSON_ACCURACY_AUDIT.md](LESSON_ACCURACY_AUDIT.md) (v2 findings, v3 re-audit, v3 coverage table) · Lesson source: [D685_lesson_extract.md](D685_lesson_extract.md)
+
+---
+
+## v3 Re-Critique (lesson-verified)
+
+**What the v3 scores describe:** the v3 lyrics (commits 0051c34 and 2ca6875) with the applied styles, which did not change from v2, so every v2 → v3 delta is lyric-only. Same context rule (study album, each track scored in its album slot). Lesson accuracy and Exam Readiness are now graded against the official lesson text ([D685_lesson_extract.md](D685_lesson_extract.md)), not the secondary sources used for v1 and v2; the five-principle definitions are still graded against the course-video source (Taylor and Phoenix) because the lesson text gives only their names. Suno verdicts are on paper; nothing has been rendered.
+
+### v1 / v2 / v3 Scoreboard
+
+| # | Track | Core v1 | Core v2 | Core v3 | Advanced v1 / v2 / v3 | Scenario recognition v1 / v2 / v3 | Lesson coverage v2 → v3 | Lyric chars v3 (limit 5000) | Core ≥7.5 | Core ≥8.5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | The Artificial Mind | 6.2 | 7.3 | **7.6** | 5.8 / 7.0 / 7.2 | 4 / 7 / 8 | 55% → 95% | 4,275 | Yes | No |
+| 2 | Data Is the Fuel | 5.8 | 7.1 | **7.5** | 5.4 / 6.6 / 6.8 | 4 / 7 / 9 | 55% → 91% | 4,059 | Yes (no margin) | No |
+| 3 | The Machine Can Be Wrong | 6.7 | 7.5 | **7.8** | 6.4 / 7.4 / 7.6 | 5 / 8 / 9 | 74% → 95% | 3,932 | Yes | No |
+| 4 | Control the Output | 7.0 | 7.8 | **8.0** | 6.6 / 7.2 / 7.4 | 6 / 8 / 9 | 58% → 100% | 3,504 | Yes | No |
+| 5 | The Five Principles | 6.3 | 7.3 | **7.5** | 6.0 / 7.0 / 7.2 | 4 / 7 / 9 | 62% → 96% | 4,118 | Yes (no margin) | No |
+| 6 | P-I-I-O-A | 7.1 | 7.8 | **7.8** | 6.4 / 7.2 / 7.2 | 8 / 9 / 9 | 65% → 97% | 4,691 | Yes | No |
+| | **Album mean** | **6.5** | **7.5** | **7.7** | **6.1 / 7.1 / 7.2** | **5.2 / 7.7 / 8.8** | **62% → 96%** | | 6 of 6 | 0 of 6 |
+
+Lesson coverage was first measured on v2 (the lesson extract arrived after v1), so v1 has no coverage figure. Coverage % = (COVERED + ½ PARTIAL) / items, from the coverage tables in LESSON_ACCURACY_AUDIT.md.
+
+**Goal check:** all six tracks meet the 7.5 goal; none reaches the 8.5 stretch. Tracks 2 and 5 sit exactly on 7.5, so one lost category point would drop them below it. All six are in the 7.0-8.4 revision band, and no Album-Context check is FAIL.
+
+**Where the v3 gains came from:** Commercial/study utility (+1 on five tracks) and Exam Readiness (scenario recognition mean 7.7 → 8.8, lesson coverage 62% → 96%) moved most. Prosody rose on four tracks because the crammed chorus heads were trimmed (T3 hallucination and adversarial lines, T5 Give Direction, T6 Input). Arc rose on four tracks because final choruses now sort or rehearse rather than repeat. Two scores fell: T3 Lyrics (-1), because the v2 strongest couplet "Recognizing signs of feeling / Isn't empathy itself" was replaced by a flatter line, and T6 Structure (-1), because the track grew to 114 sung lines and 4,691 chars.
+
+### Lesson Accuracy Summary
+
+| Track | v2 findings | HIGH | Fixed in v3 | Carried as LOW residual | v3 lesson contradictions |
+|---|---|---|---|---|---|
+| 1 | 18 | 4 | 17 | T1-08 regression scenario (outside the lesson, flagged) | 0 |
+| 2 | 13 | 1 | 12 | T2-03 byte definition | 0 |
+| 3 | 14 | 1 | 13 | T3-14 internet-data reliability (optional) | 0 |
+| 4 | 13 | 3 | 13 | none | 0 |
+| 5 | 11 | 1 | 11 | none | 0 |
+| 6 | 18 | 6 | 17 | T6-10 persona glossary sense | 0 |
+| **Album** | **87** | **16** | **83** | **4** | **0** |
+
+Every correction in the lesson extract is in the v3 lyrics: T6 separates input content ("the data you give / The raw material to process"), additional information ("Supplementary background and parameters") and context ("the surrounding circumstances"); T3 sorts by the lesson's own headings; T2 has no semi-structured data; T4 teaches only false positive and true negative, with the lesson's return-policy and digital-gift-card examples; T6 defines pre-warming as giving background first. The v3 re-audit lists 14 LOW residual notes (non-lesson examples that agree with the lesson, key-term elements not sung, one filler pre-chorus) in LESSON_ACCURACY_AUDIT.md "v3 residual items".
+
+**Lesson lists named in the brief:** all 14 are COVERED (application groups and sub-applications; three limitation categories with sub-items; interface reasons and forms; ten-step guide; FP/TN examples; four prompting contexts; five search qualities; database and research roles; five prompt parts; verbosity/tone/factual; summarization/extraction/classification; NER/POS; context; constraints). Eight key-term rows are PARTIAL, each with a reason (unsupervised anomaly detection; chatbot and statistical-analysis glossary wording; byte definition; advancements beyond cybersecurity; hallucination's "misleading, nonsensical"; GAN training process, left out because "adversarial training" is also the attack defense; SQL operations; persona glossary sense, left out to avoid teaching two personas).
+
+### v2 Remaining Issues: status in v3
+
+| v2 issue | v3 status |
+|---|---|
+| 1. T1, T2, T5 below 7.5 | FIXED: 7.6, 7.5, 7.5 |
+| 2. Crammed chorus heads (T3, T5, T6) | FIXED: 11, 9, 9 and 9 syllables |
+| 3. T3 and T1 got longer | T3 FIXED (111 → 88 sung lines, 4,568 → 3,932 chars); T1 not shortened (94 lines, 17-line bridge) |
+| 4. T3 identical Chorus 2 into a 12-line list | FIXED (7-line V3 with a spoken label) |
+| 5. Give-away scenario lines (T4 TN, T5 Evaluate Quality) | FIXED (TN mirrors the FP with the lesson's gift card; "Two prompts — which one performs better?") |
+| 6. T6 "Tell the model what surrounds the task" | FIXED ("Supplementary background and parameters") |
+| 7. Unmapped supporting material | Mostly FIXED (safeguards tied to attacks; NER/POS/sentiment placed under extraction and classification); interface forms still have no scenario |
+| 8. Unverifiable items (semi-structured, FN/TP, pre-warming) | RESOLVED by the lesson extract |
+| 9. Style notes (T5 no bass; 12-13 descriptors; five baritone leads) | Unchanged (styles not edited in v3) |
+
+### v3 Character Limits and V6 Compliance
+
+| # | Lyric chars v2 → v3 (limit 5000) | Sung lines v2 → v3 | Est. length v3 | `[Title:]` / `[Production Direction:]` / `[Vocal Direction:]` / `[End]` | Sung-line syllables |
+|---|---|---|---|---|---|
+| 1 | 4,204 → 4,275 | 93 → 94 | ~3:35-3:55 | All present | ≤12 |
+| 2 | 3,554 → 4,059 | 84 → 88 | ~3:20-3:40 | All present | ≤12 |
+| 3 | 4,568 → 3,932 | 111 → 88 | ~3:25-3:45 | All present | ≤12 |
+| 4 | 3,531 → 3,504 | 85 → 84 | ~3:15-3:30 | All present | ≤12 |
+| 5 | 3,810 → 4,118 | 84 → 94 | ~3:35-3:55 | All present | ≤12 |
+| 6 | 4,388 → 4,691 (over the 4,500 comfort line) | 108 → 114 | ~4:25-4:45 | All present | ≤12 |
+
+Counts: everything after `## LYRICS:`, stripped, tags included; sung lines are non-tag lines with `[Call]`/`[Response]` text counted (Step B's commit message counted T5 at 92 and T6 at 113 with a slightly different rule). Syllables were counted by a heuristic and hand-checked on every line of 11 or more. `tools/validate-song.py` was not re-run in Step C (no lyric changes); Step B's run reported the known lowercase-`[end]` false MISSING on all six, the T6 >4,500 WARN and the T5 "Why changed" artist WARN.
+
+### Remaining Issues (v3)
+
+1. **Two tracks have no margin on the 7.5 goal (T2, T5).** Both lose points to one long list stretch: T2's V3 runs into the 16-line bridge with no chorus between; T5's V3 is one 13-line block. A two-line hook tag or section split in each is the cheapest protection.
+2. **T6 is the longest track and closest to the character limit** (114 sung lines, 4,691 chars, a 10-line Breakdown that repeats V3's job, a 24-line final chorus). Cutting the Breakdown saves about 300 chars and 20s.
+3. **Craft losses from accuracy edits.** T3's emotional-capacity couplet ("Recognizing signs of feeling / Isn't empathy itself") and T4's temperature couplet ("Temperature controls the randomness / Not the truth of what is said", cut as non-lesson) were the v2 strongest lines. The T3 couplet is lesson-accurate and worth restoring.
+4. **Scenario gaps on tested distinctions:** T1 narrow vs general AI (the lesson's own practice question) and T4 interface forms (text, GUI, API, voice) are defined but have no situation line; T3's data-protection safeguards and T6's NER/POS have none of their own.
+5. **LOW lesson residuals** (no contradictions): the T1 regression scenario is outside the lesson; byte, SQL, hallucination and GAN key terms are partly sung; T5's pre-chorus has no lesson content.
+6. **Style notes unchanged:** T5's style names no bass (COULD IMPROVE); all six carry 12-13 descriptors; five tracks use a male baritone lead.
+7. **Nothing rendered yet.** Term intelligibility on the densest lines (T2 V3, T6 V2/V4) is unverified until Suno renders.
+
+### v3 Recommendations (priority order)
+
+1. **Protect T2 and T5:** a two-line hook tag between T2 V3 and the bridge; split T5 V3 into database and research halves.
+2. **Cut T6's Breakdown** and use the recovered characters for an NER scenario.
+3. **Add the two missing tested scenarios:** T1 narrow/general ("Plays great chess, can't do more? / Narrow — weak AI!") and T4 interface forms ("Ask a smart speaker out loud? / Voice interface!").
+4. **Restore T3's emotional-capacity couplet.**
+5. **Render all six** with the applied styles and check term intelligibility before any further lyric pass.
+
 ---
 
 ## v2 Re-Critique
 
-**What the v2 scores describe:** the revised lyrics AND the applied recommended styles. The v1 scores describe the author's original lyrics and original styles, so each delta mixes the two changes. The same context rule applies (study album, each track scored in its album slot). Source caveat unchanged: lesson files unavailable, secondary-source alignment only, no exam-dump sites. Suno verdicts are on paper; nothing has been rendered.
+**What the v2 scores describe:** the revised lyrics AND the applied recommended styles. The v1 scores describe the author's original lyrics and original styles, so each delta mixes the two changes. The same context rule applies (study album, each track scored in its album slot). Source caveat for v2: lesson files were unavailable at the time, so v2 used secondary-source alignment only (superseded by the v3 lesson-verified section above). Suno verdicts are on paper; nothing has been rendered.
 
 ### v1 vs v2 Scoreboard
 
