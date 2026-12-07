@@ -93,7 +93,7 @@ Reasoning: Gives the call-and-response a second, contrasting voice (the only fem
 Expected improvement: Stronger term-definition separation for recall, and the album's clearest sonic identity.
 Slider recommendation: Weirdness 40% / Style Influence 70% / Audio Influence N/A
 
-### Recommended Style Prompt (applied to song file)
+### Recommended Style Prompt
 
 **Choice:** Option B.
 **Why (study-album priorities):** (a) a clean pocket groove at 106 BPM with dry upfront vocals keeps "temperature", "predictable" and "true negative" crisp; (b) a second, female response voice makes every term/definition pair a literal call-and-response, which is the chorus and V3 mnemonic; (c) it gives the album its only female voice and its only neo-soul colour, the clearest identity of the six; (d) A major suits the lesson's confident, "you are in control" tone; (e) genre first, no artist or gear names, under 400 characters. Option A was a close second but keeps one voice for both roles.
@@ -239,7 +239,7 @@ Checked against general LLM and prompting knowledge; lesson file unavailable.
    Current: "Upbeat electronic funk-rock, 108 BPM, ... clean production."
    Why: Key and era let Suno lock the funk color; required `[Title:]`, direction blocks and `[End]` are absent.
    Fix:
-   a) Option B (applied to the song file): neo-soul funk-rock, A major, female response voice; Option A (E Dorian) is the fallback.
+   a) Option B (recommended): neo-soul funk-rock, A major, female response voice; Option A (E Dorian) is the fallback.
    b) Add the tags in the Compliance Checklist (about +350 chars).
 
 ### Minor Notes
@@ -255,7 +255,7 @@ Checked against general LLM and prompting knowledge; lesson file unavailable.
 1. Replace "Tell the model what you want to hear!" with "Tell the model what the goal is here!" (fix 1a); removes a misleading hook line and the Track 3 contradiction (Lyrics +1, EI +1).
 2. Replace the FP example and add temperature and model-selection scenarios; raises scenario recognition from 6 to about 8 (Commercial +1).
 3. Cut V1's backprop quatrain so the chorus lands near 38s and sing the title (Structure +1, Hook +1).
-4. Style: Option B is now applied in the song file (second response voice, key, era); notate V3 with `[Call]` / `[Response]` and add the compliance tags.
+4. Style: Adopt Option B (second response voice, key, era); notate V3 with `[Call]` / `[Response]` and add the compliance tags.
 
 ---
 

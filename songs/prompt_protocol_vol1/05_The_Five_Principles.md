@@ -2,16 +2,11 @@
 
 > Album: The Prompt Protocol: Volume I (D685 – Practical Applications of Prompt study album)
 > Lesson: L-3.1 — Making Prompts Effective (five principles, effective prompting for LLMs, search tools, databases and research)
-> Source: author-supplied lyrics, transcribed verbatim (formatting artifacts only removed). Style prompt replaced with the critic's recommended style (see `analysis/prompt_protocol_vol1/`); the author's original is kept below it.
+> Source: author-supplied lyrics and style prompt, transcribed verbatim (formatting artifacts only removed).
 
 ---
 
 ## STYLE PROMPT:
-Arena glam-rock anthem, E major, 114 BPM, stomp-clap groove, commanding male baritone mixed forward, crowd-style gang chants with hand claps on every principle, chugging power-chord guitars under the vocal, big tom fills, anthemic synth brass, 1980s arena anthem energy with modern punch, stadium reverb on chants only, drier verses
-
-**Why changed:** Adds a key, slows slightly for the dense verses, keeps guitars under the vocal, and puts a clap on every principle so the five-name chant is the hook.
-
-### Original style prompt (author)
 Anthemic stadium rock, 118 BPM, 4/4, commanding male baritone, powerful electric guitars, driving kick and snare, triumphant synthesizers, huge memorable chorus, gang vocals chanting the five principles, motivational energy, precisely articulated lyrics, rhythmic educational verses.
 
 ---

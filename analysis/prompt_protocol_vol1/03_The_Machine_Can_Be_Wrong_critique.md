@@ -92,7 +92,7 @@ Reasoning: Leans into cinematic dread with a slower half-time feel, giving long 
 Expected improvement: Better intelligibility of the 13-15 syllable chorus lines and a stronger "pause and think" moment in the album.
 Slider recommendation: Weirdness 50% / Style Influence 80% / Audio Influence N/A
 
-### Recommended Style Prompt (applied to song file)
+### Recommended Style Prompt
 
 **Choice:** Option B.
 **Why (study-album priorities):** (a) 92 BPM half-time gives each 13-15 syllable chorus line about two bars, and "clear diction mixed upfront" with bass kept under the vocal protects "hallucination", "adversarial" and "anonymize"; this outweighs Option A, which keeps 96 BPM and distorted bass; (b) gang vocal warnings put the four risk names in a chant; (c) cinematic dark rock is the album's only slow, drone-led identity and drops the "industrial" overlap with Track 2; (d) C minor carries gravity without horror; (e) genre first, no artist or gear names, under 400 characters. The original's "gritty" was removed because grit fights consonant clarity.
@@ -247,7 +247,7 @@ The order is close to the buckets, which makes the fix cheap: label the sorting 
    Current: "Dark industrial alternative rock, 96 BPM, ..."
    Why: Adjacent Track 2 is "Industrial synth-rock"; with no key or era on either, renders can converge (C6 BORDERLINE).
    Fix:
-   a) Option B (applied to the song file): cinematic dark rock, C minor, 92 BPM half-time, clear upfront diction.
+   a) Option B (recommended): cinematic dark rock, C minor, 92 BPM half-time, clear upfront diction.
    b) Option A (fallback): D minor dark alt-rock with 2000s anchor, if the author wants to keep 96 BPM.
 
 6. **Missing V6 compliance elements**
@@ -273,7 +273,7 @@ The order is close to the buckets, which makes the fix cheap: label the sorting 
 2. Shorten the four chorus head lines to 8-10 syllables or slow to 92 BPM half-time (Prosody +2, Singability +2).
 3. Add the cause to the drift definition and a three-line scenario post-chorus for hallucination, drift and bias (scenario recognition 5 to about 8).
 4. Move or trim V4 so the bridge feeds the final chorus directly (Structure +1, Skip Test +2).
-5. Style: Option B is now applied in the song file (no "industrial" overlap with Track 2, key, era, half-time room for long terms); add the V6 compliance tags.
+5. Style: Adopt Option B (no "industrial" overlap with Track 2, key, era, half-time room for long terms); add the V6 compliance tags.
 
 ---
 

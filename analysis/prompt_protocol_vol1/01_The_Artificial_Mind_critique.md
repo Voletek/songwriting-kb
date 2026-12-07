@@ -93,7 +93,7 @@ Reasoning: Pushes the opener toward synth-pop so it can never be confused with T
 Expected improvement: Stronger lesson identity for associative recall, and a proxemic shift (close verse, open chorus).
 Slider recommendation: Weirdness 40% / Style Influence 75% / Audio Influence N/A
 
-### Recommended Style Prompt (applied to song file)
+### Recommended Style Prompt
 
 **Choice:** Option B.
 **Why (study-album priorities):** (a) clean synths and chorus guitars with a forward, close-mic lead keep "unsupervised", "classification" and "reinforcement" intelligible at 112 BPM, with no distortion wall; (b) gang vocals on key terms make the learning-type chorus the hook; (c) synth-pop rock is the album's only synth-pop identity and no longer duplicates Track 6; (d) A minor verses lifting to C major choruses give a clear, welcoming opener and mark the chorus as the core concept; (e) genre first, no artist or gear names, under 400 characters. Option A was rejected because it keeps the electronic-rock identity shared with Track 6.
@@ -239,7 +239,7 @@ Checked against general AI/ML knowledge; lesson file unavailable.
    Current: "Modern electronic rock, 112 BPM, 4/4, clear male baritone vocals, ... catchy and energetic."
    Why: Without key and space, Suno fills with averages; with "catchy", "memorable" and "articulate educational lyrics" it spends descriptors on things it cannot render. The palette also nearly duplicates Track 6.
    Fix:
-   a) Option B (applied to the song file): synth-pop rock, A minor to C major, forward close-mic lead, separates from Track 6.
+   a) Option B (recommended): synth-pop rock, A minor to C major, forward close-mic lead, separates from Track 6.
    b) Option A (fallback): C major electronic rock with vocal arc, era and dry lead, if the author wants to keep the original genre.
 
 6. **Missing V6 compliance elements**
@@ -263,7 +263,7 @@ Checked against general AI/ML knowledge; lesson file unavailable.
 1. Replace "Summarization makes abbreviations" with "Summaries condense the information"; this removes the album's only outright false definition and the Track 1 vs Track 6 contradiction (Lyrics +1, Motif accuracy to CORRECT).
 2. Get robotics and detection-vs-classification into a chorus or post-chorus, and add one scenario couplet per learning type; this closes the Intention-vs-Delivery gap and raises scenario recognition from 4 to about 7 (Commercial +1, Hook +1).
 3. Cut V1's third quatrain and trim V3 to 8 lines so the chorus lands near 40s and the Chorus 2 dead zone shrinks (Structure +1, Skip Test +1).
-4. Style: Option B is now applied in the song file (key, vocal arc, era, space, and a synth-pop identity separate from Track 6); render it and confirm term intelligibility (Sonic Differentiation to PASS).
+4. Style: Adopt Option B (key, vocal arc, era, space, and a synth-pop identity separate from Track 6); render it and confirm term intelligibility (Sonic Differentiation to PASS).
 5. Add `[Title:]`, `[Production Direction:]`, `[Vocal Direction:]`, `[End]` and canonical V6 section tags; render-quality fix only, not gate-relevant.
 
 ---

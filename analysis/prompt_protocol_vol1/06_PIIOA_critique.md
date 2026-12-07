@@ -95,7 +95,7 @@ Reasoning: Half-rapped delivery is the natural home for V3 and V4's dense, irreg
 Expected improvement: Highest intelligibility of the dense verses, the strongest chant, and a clear sonic break from Track 1.
 Slider recommendation: Weirdness 35% / Style Influence 75% / Audio Influence N/A
 
-### Recommended Style Prompt (applied to song file)
+### Recommended Style Prompt
 
 **Choice:** Option B.
 **Why (study-album priorities):** (a) 100 BPM with half-rapped delivery and a dry upfront lead gives the most room for long terms in V3 and V4; (b) mixed gang vocals and call-and-response make the acronym and breakdown the hook; (c) hip-hop rock is the only rap-led identity on the album, so it no longer shadows Track 1; (d) G major gives the closer a confident, resolved tone; (e) genre first, no artist or gear names, 330 characters.
@@ -132,7 +132,7 @@ Slider recommendation: Weirdness 35% / Style Influence 75% / Audio Influence N/A
 | Transition Consciousness | STRONG | The outro's "Build the prompt the proper way!" ends the album on its practical thesis, and the chant bookend closes the loop. As a closer, no next-track gravity is needed. |
 | Dramatic Irony | ABSENT | Not a narrative album. |
 | Motif & Callback Accuracy | MINOR ISSUE | "Text summarization — condense the meaning!" is correct but contradicts Track 1's "Summarization makes abbreviations"; "five components" follows Track 5's "five principles" without a distinction. |
-| Sonic Differentiation | BORDERLINE (original) | Against Track 5 (stadium rock, gang chants) overlap is about 60%; against Track 1 (electronic rock, baritone, electronic bass, electric guitars, punchy drums, 112 BPM) about 85%. The applied Option B resolves this. |
+| Sonic Differentiation | BORDERLINE (original) | Against Track 5 (stadium rock, gang chants) overlap is about 60%; against Track 1 (electronic rock, baritone, electronic bass, electric guitars, punchy drums, 112 BPM) about 85%. The recommended Option B would resolve this. |
 
 ---
 
@@ -244,7 +244,7 @@ Checked against public secondary material on prompt anatomy and general NLP know
    Current: "Rhythmic electronic rock anthem, 114 BPM, ..., gritty articulate male baritone, ..."
    Why: Song-to-lesson association needs distinct identities (C6 BORDERLINE); "gritty" works against consonants.
    Fix:
-   a) Option B (applied): hip-hop rock, G major, 100 BPM.
+   a) Option B (recommended): hip-hop rock, G major, 100 BPM.
    b) Add `[Title:]`, direction tags, `[End]`, and notate V4 and the Breakdown with `[Call]` / `[Response]`.
 
 ### Minor Notes
@@ -260,7 +260,7 @@ Checked against public secondary material on prompt anatomy and general NLP know
 1. Fix the Input vs Additional Information vs context boundary (Flag 1); the closer's most exam-relevant correction (Lyrics +1, Intention to MATCH).
 2. Move V4 and the Breakdown ahead of V3 and the bridge, and trim V3 to the task-trio quatrain (Structure +1, Skip Test +2).
 3. Fix the Persona gloss and add context to the verbosity/tone/constraints line with scenario cues (Commercial and scenario recognition up).
-4. Apply Option B (done in the song file) and add the V6 compliance tags with `[Call]` / `[Response]` notation.
+4. Adopt Option B and add the V6 compliance tags with `[Call]` / `[Response]` notation.
 
 ---
 
@@ -270,4 +270,4 @@ Checked against public secondary material on prompt anatomy and general NLP know
 
 → **Proceed to Revise (Stage 3).** Revise Flags 1-5; the structure and scenario engine are sound and should be the template for revising Tracks 1-5.
 
-No Album-Context FAIL. Advanced 6.4 trails Core 7.1 mainly because of static space and the V3 dead zone, both addressed by the applied style and Flag 3.
+No Album-Context FAIL. Advanced 6.4 trails Core 7.1 mainly because of static space and the V3 dead zone, both addressed by the recommended style (Option B) and Flag 3.

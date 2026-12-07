@@ -94,7 +94,7 @@ Reasoning: Moves toward dance-industrial so the track is unmistakable next to Tr
 Expected improvement: Strongest possible differentiation from Track 3 and a groove that carries list sections better.
 Slider recommendation: Weirdness 45% / Style Influence 75% / Audio Influence N/A
 
-### Recommended Style Prompt (applied to song file)
+### Recommended Style Prompt
 
 **Choice:** Option B.
 **Why (study-album priorities):** (a) half-spoken verses mixed upfront, bass held below the vocal and minimal reverb keep "structured", "unstructured" and "anomalous" clear, where Option A's distorted industrial rock risks a consonant-burying wall; (b) call-and-response gang chants make "Data is the fuel! / Patterns are the key!" a two-part hook; (c) four-on-the-floor electro-industrial is the album's only dance-grid identity and no longer shares "industrial rock" with Track 3; (d) D minor keeps the cold machine tone; (e) genre first, no artist or gear names, under 400 characters.
@@ -238,7 +238,7 @@ Checked against general AI/ML knowledge; lesson file unavailable.
    Current: "Industrial synth-rock, 120 BPM, 4/4, rhythmic male baritone, ..."
    Why: Suno averages missing dimensions, and two keyless "industrial" baritone prompts on adjacent tracks risk similar renders (C6 BORDERLINE).
    Fix:
-   a) Option B (applied to the song file): electro-industrial dance-rock, D minor, 118 BPM, vocal upfront.
+   a) Option B (recommended): electro-industrial dance-rock, D minor, 118 BPM, vocal upfront.
    b) Option A (fallback): E minor industrial synth-rock with 1990s anchor, if the author wants to keep the original genre.
 
 6. **Missing V6 compliance elements and a misleading section label**
@@ -263,7 +263,7 @@ Checked against general AI/ML knowledge; lesson file unavailable.
 1. Rebuild V3 and V4 as 8 lines of scenario call-and-response and move one chorus between them; this removes the 60s dead zone and turns the industry list into applied recall (Structure +1, Skip Test +2, Commercial +1).
 2. Put the structured vs unstructured definition into the final chorus ("Rows and columns — structured! / Text and audio — unstructured!") (Intention vs Delivery to MATCH, Hook +1).
 3. Fix E1 and E2 so verse and chorus agree on fine-tuning and data quality (Lyrics +1).
-4. Style: Option B is now applied in the song file (key, era, vocal arc, dance-grid identity separate from Track 3); render and confirm the vocal sits above the bass (C6 to PASS).
+4. Style: Adopt Option B (key, era, vocal arc, dance-grid identity separate from Track 3); render and confirm the vocal sits above the bass (C6 to PASS).
 5. Add `[Title:]`, direction blocks, `[End]`, and rename `[Verse 4 – Industry Breakdown]`.
 
 ---
