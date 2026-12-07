@@ -4,9 +4,10 @@
 **Scope:** Six-track educational study album for WGU D685 (Practical Applications of Prompt). Critique run with `core/methodology/critique.md` (Layers 1, 2, 2.5, 3 plus calibration), report format `references/CRITIQUE_REPORT_TEMPLATE.md`, Suno V6 conventions from `references/V6_TAG_DISCOVERY.md` and `references/V6_TAG_REFERENCE.md`. Each report adds an Educational Accuracy lens and an Exam Readiness section.
 **Context rule:** every track is scored as a study and memorization tool in its album slot, not as a radio single.
 **Source limitation:** the WGU lesson files (L-1.1.txt etc.) are unavailable. Accuracy is checked against general, well-established AI/ML knowledge; exam alignment uses public secondary study material (the Phoenix & Taylor course text for the five principles, public study notes for the limitation categories and prompt anatomy). It is secondary-source alignment, not official. No exam-dump sites were used.
-**Not run:** `tools/validate-song.py` (enforces v5.5 rules and false-fails V6 material).
+**Not run (v1):** `tools/validate-song.py` (enforces v5.5 rules and false-fails V6 material). The v2 revision commit ran it once; it reported `[end]` missing on all six (its regex is lowercase-only; the files use canonical V6 `[End]`), a >4,500-char WARN on Track 3 (under the 5,000 limit) and an artist WARN on Track 5 from the "Why changed" note wording (see the revision commit message).
+**Revision status:** v2. The lyrics were revised at the user's request against the v1 reports (commit ed93007); the author's original lyrics are in [originals/](originals/). This summary keeps the v1 record below and adds the v2 re-critique first.
 
-Per-track reports:
+Per-track reports (v1):
 [01](01_The_Artificial_Mind_critique.md) ·
 [02](02_Data_Is_the_Fuel_critique.md) ·
 [03](03_The_Machine_Can_Be_Wrong_critique.md) ·
@@ -14,9 +15,121 @@ Per-track reports:
 [05](05_The_Five_Principles_critique.md) ·
 [06](06_PIIOA_critique.md)
 
+Per-track re-critiques (v2):
+[01](01_The_Artificial_Mind_critique_v2.md) ·
+[02](02_Data_Is_the_Fuel_critique_v2.md) ·
+[03](03_The_Machine_Can_Be_Wrong_critique_v2.md) ·
+[04](04_Control_the_Output_critique_v2.md) ·
+[05](05_The_Five_Principles_critique_v2.md) ·
+[06](06_PIIOA_critique_v2.md)
+
 ---
 
-## Scoreboard
+## v2 Re-Critique
+
+**What the v2 scores describe:** the revised lyrics AND the applied recommended styles. The v1 scores describe the author's original lyrics and original styles, so each delta mixes the two changes. The same context rule applies (study album, each track scored in its album slot). Source caveat unchanged: lesson files unavailable, secondary-source alignment only, no exam-dump sites. Suno verdicts are on paper; nothing has been rendered.
+
+### v1 vs v2 Scoreboard
+
+| # | Track | Core v1 | Core v2 | Δ | Advanced v1 | Advanced v2 | Δ | Scenario recognition v1 | Scenario recognition v2 | Suno verdict v2 (applied style) | Gate v2 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | The Artificial Mind | 6.2 | 7.3 | +1.1 | 5.8 | 7.0 | +1.2 | 4/10 | 7/10 | OPTIMAL | 7.0-8.4: revise (below 7.5 goal) |
+| 2 | Data Is the Fuel | 5.8 | 7.1 | +1.3 | 5.4 | 6.6 | +1.2 | 4/10 | 7/10 | OPTIMAL | 7.0-8.4: revise (below 7.5 goal) |
+| 3 | The Machine Can Be Wrong | 6.7 | 7.5 | +0.8 | 6.4 | 7.4 | +1.0 | 5/10 | 8/10 | OPTIMAL | 7.0-8.4: revise (meets goal) |
+| 4 | Control the Output | 7.0 | 7.8 | +0.8 | 6.6 | 7.2 | +0.6 | 6/10 | 8/10 | OPTIMAL | 7.0-8.4: revise (meets goal) |
+| 5 | The Five Principles | 6.3 | 7.3 | +1.0 | 6.0 | 7.0 | +1.0 | 4/10 | 7/10 | COULD IMPROVE (no bass named) | 7.0-8.4: revise (below 7.5 goal) |
+| 6 | P-I-I-O-A | 7.1 | 7.8 | +0.7 | 6.4 | 7.2 | +0.8 | 8/10 | 9/10 | OPTIMAL | 7.0-8.4: revise (meets goal) |
+| | **Album mean** | **6.5** | **7.5** | **+1.0** | **6.1** | **7.1** | **+1.0** | **5.2/10** | **7.7/10** | | |
+
+**Goal check:** goal is each track at 7.5 or higher (stretch 8.5). Tracks 3, 4 and 6 meet it. Tracks 1 (7.3), 2 (7.1) and 5 (7.3) are below it. No track reaches 8.5. The four tracks that were below 7.0 ("return to concept") are now in the 7.0-8.4 revision band with Tracks 4 and 6, and no Album-Context check is FAIL, so no override applies.
+
+**Where the gains came from:** Arrangement (+1.8 mean), Lyrics (+1.5), Commercial/study utility (+1.2) and Structure (+1.0) moved most. Skip Test rose from a 5.3 mean to 6.8 because the catalogue dead zones are gone. Prosody rose by one point on five tracks; Tracks 3 and 5 stay at 6 and 7 because their most exam-relevant chorus lines are still about 13 syllables. Some of the Genre, Voice/Accent, Soundbox and Sonic Differentiation gain comes from the applied styles rather than the lyric revision.
+
+### HIGH Flags: Before and After
+
+| Track | Before (v1) | After (v2) | Status |
+|---|---|---|---|
+| 1 | "Summarization makes abbreviations" | "Summaries condense the information" | FIXED; agrees with Track 6 |
+| 3 | "Three categories, understand / Fundamental, practical, societal demands"; "Fundamental limitations! / Practical limitations! / Societal implications!" | Pre-chorus "Fundamental — data, sense, no feeling / Practical — bias, ethics, nuance / Societal — what it does to us"; verse and bridge labels; final-chorus sort "[Call] Bound by its training data? / [Response] Fundamental! … [Call] Echo chambers, filter bubbles? / [Response] Societal!"; "Practical challenges!" | FIXED; every study-note item sorted, term matches the lesson |
+| 4 | "Tell the model what you want to hear!" | "Tell the model what you need, and steer!" | FIXED; agrees with Track 3 |
+| 6 | "I — Input — information!"; "Context, boundaries, limitations!"; "Additional information adds context"; "Context is the surrounding information" | "I — Input — content, the context you give!"; "Constraints, boundaries, limitations!"; "Input content is the context / The raw material you provide / Additional information sets the limits"; "I — Input — provide the context!" | FIXED; one V2 echo remains ("Tell the model what surrounds the task", MEDIUM) |
+
+### v1 Flag Status (all 32 flags)
+
+| Track | HIGH | MEDIUM | LOW | UNVERIFIED | Fixed | Partial | Still unverified |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 3 | 3 | 0 | 7 | 0 | 0 |
+| 2 | 0 | 2 | 2 | 1 | 4 | 0 | 1 (semi-structured data) |
+| 3 | 1 | 1 | 3 | 0 | 5 | 0 | 0 |
+| 4 | 1 | 2 | 1 | 1 | 3 | 1 (backprop wording) | 1 (FN/TP coverage) |
+| 5 | 0 | 3 | 2 | 0 | 5 | 0 | 0 |
+| 6 | 1 | 2 | 2 | 0 | 5 | 0 | 0 (pre-warming term still unverifiable) |
+| **Total** | **4** | **13** | **13** | **2** | **29** | **1** | **2** |
+
+### Memorization Targets: Scenario Line per Target
+
+Every target in the README study table now has at least one "situation → term" line.
+
+| Track | Target | Example scenario line (v2) | Where |
+|---|---|---|---|
+| 1 | Supervised vs unsupervised vs reinforcement | "Group the shoppers, no tags known? / Unsupervised — patterns shown!" | Post-Chorus x2 |
+| 1 | NLP vs computer vision vs robotics | "Chatbot reads a customer's words? / NLP!"; "Arm assembles parts on the line? / Robotics!" | Bridge |
+| 1 | Object detection vs image classification | "Find each car and draw the box? / Object detection!"; "One label for the whole photo? / Image classification!" | Bridge |
+| 2 | Structured vs unstructured | "Sales in a table? / Structured!"; "Reviews and photos? / Unstructured!" | Post-Chorus 1 |
+| 2 | Initial training vs fine-tuning | "Train from scratch on mountains of text? / Initial training!"; "Clinic's model learns its own charts? / Fine-tuning — no fresh start!" | Post-Chorus 2 |
+| 2 | Capabilities and industry applications | "Machine about to fail? / Manufacturing — predictive maintenance!" | Bridge (capabilities list in V3 has none) |
+| 3 | Hallucination vs drift vs bias | "Cites a case that never was? / Hallucination!"; "Worked last year, now it's slipping? / AI drift!" | Post-Chorus |
+| 3 | Fundamental vs practical vs societal | "Takes the sarcasm literally? / Practical!"; "Echo chambers, filter bubbles? / Societal!" | Final Chorus |
+| 3 | Security, privacy, ethics, oversight | "Patient records left exposed? / Privacy and security!"; "Loan denied and no one checks? / Human oversight!" | Post-Chorus |
+| 4 | High vs low temperature | "Policy wording, same each time? / Low temperature!" | Post-Chorus |
+| 4 | False positive vs true negative | "Bot approves a return past ninety days? / False positive!" | Verse 3 |
+| 4 | Prompt design and iterative refinement | "Answer's vague and off the mark? / Refine the prompt and iterate!" | Post-Chorus |
+| 5 | The five principles | "Needs a table, got a paragraph? / Specify format!" | Post-Chorus |
+| 5 | LLM vs search vs database vs research | "Pull every order over fifty dollars? / Databases — schema, syntax, criteria!" | Bridge |
+| 6 | PIIOA components | "Act as a cybersecurity analyst! / That's persona!" | Verse 3, Breakdown |
+| 6 | Summarization vs extraction vs classification | "Pull every date from the contract? / Extract!" | Final Chorus |
+| 6 | Verbosity vs tone vs context vs constraints | "Too stiff, too casual? / Tone!"; "Stay under a hundred words? / Constraints!" | Final Chorus |
+
+### v2 Character Limits and V6 Compliance
+
+| # | Lyrics chars v2 (limit 5000) | Sung lines v1 → v2 | Est. length v2 | `[Title:]` / `[Production Direction:]` / `[Vocal Direction:]` / `[End]` | Style chars (unchanged) |
+|---|---|---|---|---|---|
+| 1 | 4,204 | 80 → 93 | ~3:30-3:50 | All present | 361 |
+| 2 | 3,554 | 90 → 84 | ~3:15-3:30 | All present | 317 |
+| 3 | 4,568 (over the 4,500 comfort line) | 95 → 111 | ~4:15-4:40 | All present | 323 |
+| 4 | 3,531 | 80 → 85 | ~3:15-3:30 | All present | 291 |
+| 5 | 3,810 | 100 → 84 | ~3:15-3:30 | All present | 332 |
+| 6 | 4,388 | 108 → 108 | ~4:15-4:30 | All present | 330 |
+
+Length is estimated with the v1 rule (2.5s per sung line) as the upper figure; the lower figure allows for the short call lines. Counts: everything after `## LYRICS:`, stripped, tags included. All six use canonical V6 event tags and `[Call]` / `[Response]` notation, with at most two event tags per section. `tools/validate-song.py` flags `[End]` as missing on all six because its regex only matches lowercase `[end]`; that is a validator limitation, not a lyric issue.
+
+### Remaining Issues (v2)
+
+Album-wide patterns:
+
+1. **Three tracks below the 7.5 goal (1, 2, 5).** Each needs one more targeted pass, not a rebuild: T1's ML task trio (regression, classification, clustering) has no scenario and the bridge's back half reverts to term-to-gloss; T2's capability list (V3) has no scenarios and two rhyme-filler lines remain ("Without starting from zero later", "From the data, meaning surges"); T5's principle scenarios are heard once and the final chorus repeats the intro chant instead of rehearsing them.
+2. **Crammed chorus heads on the most exam-relevant lines.** T3 "Hallucination — fabricated information!" and "Adversarial attacks — input manipulation!" (about 13 syllables, three times each) and T5 "Give direction — style or persona, set the role!" (about 13, three times). T6's "I — Input — content, the context you give!" is shorter but jolts the chant meter.
+3. **Two tracks got longer.** T3 (111 sung lines, 4,568 chars, 24-line final chorus) and T1 (93 lines, 16-line bridge). Shorter songs mean more repetitions per study hour; T3 also has the least character headroom.
+4. **Identical Chorus 2 into a list verse.** T3 (Chorus 2 → 12-line safeguards V3) is the one remaining full dead-zone risk; T2, T4 and T6 repeat Chorus 2 exactly but follow it with a new post-chorus or call-and-response, which resets attention.
+5. **Scenario lines that give the answer away.** T4 "Correctly rejects a gift card return? / True negative!" and T5 "Which draft is best? Test and score!" contain their own definition; T4's TN line should mirror the FP line on the same rule ("Bot refuses a return past ninety days?").
+6. **One echo of the T6 HIGH-flag blur.** V2 "Tell the model what surrounds the task" attaches the old "surrounding information" definition of context to Additional Information (MEDIUM).
+7. **Unmapped supporting material.** T3 safeguards (adversarial training, sanitization, anonymization, consent) are not matched to the risks they mitigate; T6's NER, part-of-speech and sentiment lines and T4's interface types have no scenarios.
+8. **Still unverifiable without the lesson files:** semi-structured data (T2), false negatives and true positives (T4), the term "pre-warming" (T6).
+9. **Style notes:** T5's applied style names no bass layer (COULD IMPROVE; alternatives in its v2 report). All six styles carry 12-13 descriptors, over the Tier 3 v5.5 count heuristic that is not re-validated for V6. Five tracks still use a male baritone lead.
+
+### v2 Recommendations (priority order)
+
+1. **T2, T1, T5 first** (the three below goal): T2 V3 capability scenarios and the two filler lines; T1 regression/clustering scenarios in place of the bridge's back half; T5 scenario calls in the final chorus. Each is 4-8 lines and targets the categories that hold the score down.
+2. **Trim the crammed chorus heads** on T3 and T5 and the T6 Input line (one line each).
+3. **Cut T3** (final chorus category-name lines, V3 to 8 lines) to recover about 40s and character headroom.
+4. **Fix the two give-away scenario lines** (T4 TN, T5 Evaluate Quality) and the T6 V2 "surrounds the task" line.
+5. **Render all six** with the applied styles and check term intelligibility on the densest lines before any further lyric pass.
+
+---
+
+## v1 Scoreboard (author's original lyrics and styles)
+
+The sections from here to the end are the v1 critique record and describe the author's original lyrics.
 
 | # | Track | Core composite | Advanced composite | Suno verdict (author's original style) | Gate result | Exam alignment: scenario recognition | Top exam gap |
 |---|---|---|---|---|---|---|---|
@@ -28,13 +141,13 @@ Per-track reports:
 | 6 | P-I-I-O-A | 7.1 | 6.4 | MISMATCHED (4 SUBOPTIMAL) | 7.0-8.4: revise (Stage 3) | 8/10 | "Context" assigned to Additional Information, never to Input Content |
 | | **Album mean** | **6.5** | **6.1** | | No track clears 8.5 | **5.2/10** | |
 
-No Album-Context check returned FAIL, so no override applies. The Suno verdicts describe the author's original style prompts; the recommended replacements were applied to the song files at the user's request, with the originals preserved in each file (see Style Changes). All scores in this summary and the reports describe the author's original styles. "MISMATCHED" for Tracks 1 and 6 comes from the four-SUBOPTIMAL counting rule (omissions and the Track 1 / Track 6 palette duplication), not from a style that fights the lyrics.
+No Album-Context check returned FAIL, so no override applies. The Suno verdicts describe the author's original style prompts; the recommended replacements were applied to the song files at the user's request, with the originals preserved in each file (see Style Changes). All v1 scores in this summary and the v1 reports describe the author's original lyrics and styles (v2 scores are in the v2 Re-Critique section above). "MISMATCHED" for Tracks 1 and 6 comes from the four-SUBOPTIMAL counting rule (omissions and the Track 1 / Track 6 palette duplication), not from a style that fights the lyrics.
 
 **Reading the gate:** four tracks fall below 7.0, which under the methodology means "return to concept". For this album that means a structural rebuild of the verses around the memorization targets and scenarios, not a new topic. Each report's Decision Gate gives the brief. Track 6's structure (define, relate, apply in a scenario, quiz, recap) is the template.
 
 ---
 
-## Character-Limit Status
+## Character-Limit Status (v1 lyrics)
 
 Counted with a Python script over the lyrics as given in each song file (everything after `## LYRICS:`, stripped, section tags included). Style counts are the full style prompt strings.
 
@@ -53,7 +166,7 @@ All six are under 5000 even after adding the missing `[Title:]`, `[Production Di
 
 ## Style Changes (applied to `songs/prompt_protocol_vol1/` at the user's request)
 
-Priorities for "better", in order: (a) intelligibility of dense technical terms, (b) chorus mnemonic memorability, (c) a distinct sonic identity per lesson, (d) a key that fits the lesson's tone, (e) Suno V6 conventions (style = the WHAT, genre first, no artist or gear names, ≤1000 chars). No original scored OPTIMAL, so each track takes the better alternative from its report (Option B in all six). At the user's request these styles were applied to the song files; the author's original is preserved below the new style in each file, and lyrics are unchanged. Scores elsewhere in this summary describe the original styles.
+Priorities for "better", in order: (a) intelligibility of dense technical terms, (b) chorus mnemonic memorability, (c) a distinct sonic identity per lesson, (d) a key that fits the lesson's tone, (e) Suno V6 conventions (style = the WHAT, genre first, no artist or gear names, ≤1000 chars). No original scored OPTIMAL, so each track takes the better alternative from its report (Option B in all six). At the user's request these styles were applied to the song files; the author's original is preserved below the new style in each file. Lyrics were unchanged by the style step (they were revised later in the v2 pass). v1 scores describe the original styles; v2 scores include the applied styles.
 
 | # | Original style (author) | New style (applied) | Reason (priority) |
 |---|---|---|---|
@@ -79,7 +192,7 @@ Result: PASS. Every track has a unique genre, key, tempo/feel combination and si
 
 ---
 
-## Cross-Album Patterns
+## Cross-Album Patterns (v1)
 
 1. **Choruses train term recall, not scenario recognition.** Five of six choruses pair a term with a one- or two-word gloss. That supports "name the term" questions but not the applied, scenario-style questions the D685 OA is described as using. Track 6 Verse 4 ("Act as a cybersecurity analyst! / That's persona!") and its Breakdown are the only sections that rehearse mapping a situation to a term. Album scenario recognition averages 5.2/10.
 2. **Targets named but not defined in the chorus.** Structured vs unstructured (T2), the three limitation categories (T3), the four prompting environments (T5) and verbosity/tone/context/constraints (T6) each reach a chorus as a list of names only.
@@ -93,7 +206,7 @@ Result: PASS. Every track has a unique genre, key, tempo/feel combination and si
 
 ---
 
-## Educational Accuracy Flags (all tracks)
+## Educational Accuracy Flags (v1, all tracks; v2 status in the v2 Re-Critique section)
 
 Severity: HIGH = teaches something wrong or blurs a target distinction; MEDIUM = partial or misleading; LOW = filler or wording.
 
@@ -136,7 +249,7 @@ Concrete 2-3 line fixes for every flag are in the per-track reports (Flagged Iss
 
 ---
 
-## Exam Alignment (secondary-source, not official)
+## Exam Alignment (v1; secondary-source, not official)
 
 | # | Concepts checked | Match to public course material | Scenario recognition | Highest-value exam fix |
 |---|---|---|---|---|
@@ -149,7 +262,7 @@ Concrete 2-3 line fixes for every flag are in the per-track reports (Flagged Iss
 
 ---
 
-## Top Album-Wide Recommendations (priority order)
+## Top Album-Wide Recommendations (v1, priority order; addressed by the v2 revision except where listed under Remaining Issues)
 
 1. **Fix the four HIGH accuracy flags first** (T1 summarization, T3 category sort, T4 "want to hear", T6 context boundary). Each is one to four lines and each removes something an applied exam question could punish.
 2. **Add scenario lines to every chorus or post-chorus, using T6 Verse 4 as the model.** One "situation? → term!" line per memorization target lifts album scenario recognition from about 5 to about 7-8 and is the single biggest exam-readiness gain.
